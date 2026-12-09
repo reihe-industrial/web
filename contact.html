@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>聯絡我們｜瑞禾開發 瑞禾不動產經紀股份有限公司</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="聯絡我們｜瑞禾開發 瑞禾不動產經紀股份有限公司">
+<meta property="og:description" content="有廠房廠地買賣、租賃或諮詢需求，歡迎填寫線上表單或直接致電、加LINE聯絡瑞禾開發，我們將盡快與您聯繫。">
+<meta property="og:image" content="https://reihe-industrial.github.io/web/assets/common/brand-banner.jpg">
+<meta property="og:url" content="https://reihe-industrial.github.io/web/contact.html">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="description" content="有廠房廠地買賣、租賃或諮詢需求，歡迎填寫線上表單或直接致電、加LINE聯絡瑞禾開發，我們將盡快與您聯繫。">
+<meta name="keywords" content="瑞禾開發聯絡方式,工業地產諮詢,廠房買賣詢問,瑞禾不動產電話">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;background:#fff;color:#1a2635;line-height:1.75;}
+:root{
+  --p:#1C5739;--pd:#0e3520;--a:#EAB500;--ad:#c99a00;
+  --gm:#2a7a52;--gl:#AFC89D;--bg:#f5f8f6;--bd:#deeae2;
+  --tx:#1a2635;--muted:#5a6a6a;--w:#fff;--r:12px;
+  --sh:0 2px 12px rgba(28,87,57,0.08);--shh:0 10px 32px rgba(28,87,57,0.16);
+}
+nav{position:sticky;top:0;z-index:200;background:#fff;height:68px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 0 var(--bd),0 2px 12px rgba(0,0,0,0.06);}
+.nav-logo{height:42px;width:auto;display:block;}
+.nav-menu{display:flex;gap:0;list-style:none;}
+.nav-menu a{display:block;padding:8px 13px;color:var(--muted);text-decoration:none;font-size:0.84rem;font-weight:500;border-radius:6px;transition:all .18s;}
+.nav-menu a:hover{color:var(--p);background:var(--bg);}
+.nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--a);color:var(--p);font-size:0.83rem;font-weight:800;padding:8px 18px;border-radius:8px;text-decoration:none;transition:all .18s;}
+.nav-cta:hover{background:var(--ad);}
+.nav-burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;}
+.nav-burger span{display:block;width:22px;height:2px;background:var(--muted);border-radius:2px;}
+
+.sec{padding:44px 5%;}
+.sl{display:inline-block;background:var(--gl);color:var(--p);font-size:0.68rem;font-weight:700;padding:3px 13px;border-radius:50px;letter-spacing:.08em;margin-bottom:9px;}
+
+.contact-hero{max-width:820px;margin:0 auto;text-align:center;padding:40px 5% 8px;}
+.contact-hero h1{font-size:clamp(1.6rem,3.6vw,2.3rem);color:var(--pd);font-weight:800;line-height:1.3;}
+.contact-hero .desc{font-size:0.92rem;color:var(--muted);margin-top:14px;max-width:560px;margin-left:auto;margin-right:auto;}
+
+.contact-wrap{display:grid;grid-template-columns:1.15fr 0.85fr;gap:28px;max-width:1020px;margin:0 auto;align-items:start;}
+@media(max-width:820px){.contact-wrap{grid-template-columns:1fr;}}
+
+.cform-box{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:30px 28px;box-shadow:var(--sh);}
+.cform-box h2{font-size:1.1rem;color:var(--pd);font-weight:800;margin-bottom:6px;}
+.cform-box .sub{font-size:0.84rem;color:var(--muted);margin-bottom:22px;}
+.cf-field{margin-bottom:16px;}
+.cf-field label{display:block;font-size:0.82rem;font-weight:700;color:var(--p);margin-bottom:6px;}
+.cf-field input,.cf-field textarea{width:100%;border:1px solid var(--bd);border-radius:8px;padding:11px 13px;font-size:0.9rem;font-family:inherit;color:var(--tx);background:var(--bg);transition:border-color .15s,background .15s;}
+.cf-field input:focus,.cf-field textarea:focus{outline:none;border-color:var(--p);background:#fff;}
+.cf-field textarea{resize:vertical;min-height:96px;}
+.cf-submit{width:100%;background:var(--a);color:var(--p);font-size:1rem;font-weight:800;padding:13px;border:none;border-radius:50px;cursor:pointer;margin-top:4px;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 16px rgba(234,181,0,0.35);}
+.cf-submit:hover{transform:translateY(-1px);}
+.cf-note{font-size:0.72rem;color:var(--muted);margin-top:12px;text-align:center;}
+
+.cinfo-card{background:var(--pd);border-radius:16px;padding:28px 26px;color:#fff;}
+.cinfo-card h3{font-size:1rem;font-weight:800;margin-bottom:16px;color:#fff;}
+.cinfo-row{display:flex;align-items:flex-start;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,0.12);}
+.cinfo-row:last-of-type{border-bottom:none;}
+.cinfo-row svg{width:19px;height:19px;stroke:var(--a);flex-shrink:0;margin-top:2px;}
+.cinfo-row .lbl{font-size:0.65rem;color:rgba(255,255,255,0.55);letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px;}
+.cinfo-row .val{font-size:0.9rem;font-weight:700;color:#fff;line-height:1.5;}
+.cinfo-row a{color:#fff;text-decoration:none;}
+.cinfo-row a:hover{color:var(--a);}
+.cinfo-line-box{margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.14);display:flex;align-items:center;gap:14px;text-decoration:none;}
+.cinfo-line-box img{width:72px;height:72px;border-radius:8px;background:#fff;padding:4px;flex-shrink:0;}
+.cinfo-line-box .lbl{font-size:0.65rem;color:rgba(255,255,255,0.55);letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px;}
+.cinfo-line-box .val{font-size:0.86rem;font-weight:700;color:#fff;}
+.cinfo-call{display:block;text-align:center;margin-top:20px;background:var(--a);color:var(--p);font-weight:800;padding:12px;border-radius:50px;text-decoration:none;font-size:0.9rem;transition:background .2s;}
+.cinfo-call:hover{background:var(--ad);}
+
+footer{background:#0a2516;color:rgba(255,255,255,0.42);text-align:center;padding:20px 5%;font-size:0.77rem;line-height:1.8;}
+footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
+
+@media(max-width:760px){.nav-menu{display:none;}}
+
+.has-dropdown{position:relative;}
+.has-dropdown > a::after{content:' ▾';font-size:0.65em;opacity:0.6;}
+.dropdown{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--bd);border-radius:12px;box-shadow:var(--shh);padding:20px 22px;gap:26px;grid-template-columns:repeat(4,132px);z-index:300;}
+.has-dropdown:hover .dropdown{display:grid;}
+.dd-title{font-size:0.66rem;font-weight:800;color:var(--ad);letter-spacing:.08em;margin-bottom:9px;}
+.dropdown a{display:block;font-size:0.82rem;color:var(--tx);text-decoration:none;padding:4px 0;white-space:nowrap;}
+.dropdown a:hover{color:var(--p);font-weight:700;}
+@media(max-width:900px){.dropdown{grid-template-columns:repeat(2,1fr);position:static;transform:none;display:none;box-shadow:none;border:none;padding:8px 0 8px 16px;}
+.has-dropdown.open .dropdown{display:grid;}
+.has-dropdown > a::after{display:none;}
+.nav-burger{display:flex;}
+.nav-menu{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:14px 5%;gap:4px;box-shadow:0 8px 24px rgba(0,0,0,0.12);border-top:1px solid var(--bd);}
+.nav-menu.open{display:flex;}
+nav{position:relative;}
+}
+</style>
+</head>
+<body>
+
+<nav id="top">
+  <a href="index.html"><img src="assets/common/logo.png" alt="瑞禾不動產經紀股份有限公司" class="nav-logo"></a>
+  <button class="nav-burger" id="burger" aria-label="選單"><span></span><span></span><span></span></button>
+  <ul class="nav-menu" id="nm">
+    <li><a href="about.html">關於我們</a></li>
+    <li><a href="search.html">物件搜尋</a></li>
+    <li><a href="performance.html">媒合實績</a></li>
+    <li class="has-dropdown">
+      <a href="parks.html" onclick="return toggleDropdown(event,this)">服務園區</a>
+      <div class="dropdown">
+        <div class="dd-col"><div class="dd-title">台中市</div>
+          <a href="park-taichung.html">台中產業園區</a>
+          <a href="park-dali.html">大里產業園區</a>
+          <a href="park-software.html">台中軟體園區</a>
+          <a href="park-taichungport-rel.html">台中港關連園區</a>
+          <a href="park-taichungport-tech.html">台中港科技園區</a>
+          <a href="park-dajia.html">大甲幼獅園區</a>
+          <a href="park-tanzi.html">潭子科技園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">彰化縣</div>
+          <a href="park-zhangbin.html">彰濱產業園區</a>
+          <a href="park-fangyuan.html">芳苑產業園區</a>
+          <a href="park-fuxing.html">福興產業園區</a>
+          <a href="park-pitou.html">埤頭產業園區</a>
+          <a href="park-quanxing.html">全興產業園區</a>
+          <a href="park-shetou.html">社頭織襪園區</a>
+          <a href="park-tianzhong.html">田中產業園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">苗栗縣</div>
+          <a href="park-tongluo.html">銅鑼產業園區</a>
+          <a href="park-toufen.html">頭份產業園區</a>
+          <a href="park-zhunan.html">竹南產業園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">南投縣</div>
+          <a href="park-nangang.html">南崗產業園區</a>
+          <a href="park-zhushan.html">竹山產業園區</a>
+        </div>
+      </div>
+    </li>
+    <li><a href="organization.html">組織架構</a></li>
+    <li><a href="industry-news.html">產業動態</a></li>
+    <li><a href="faq.html">常見問題</a></li>
+    <li><a href="contact.html">聯絡我們</a></li>
+  </ul>
+  <a href="contact.html#form" class="nav-cta">立即詢問</a>
+</nav>
+
+<div class="contact-hero">
+  <span class="sl">CONTACT US</span>
+  <h1>聯絡我們</h1>
+  <p class="desc">有廠房廠地買賣、租賃或諮詢需求，歡迎填寫下方表單，或直接致電、加LINE聯絡我們，將由專人盡快與您聯繫。</p>
+</div>
+
+<section class="sec" id="form">
+  <div class="contact-wrap">
+    <div class="cform-box">
+      <h2>線上諮詢表單</h2>
+      <p class="sub">留下您的聯絡方式與需求，我們會盡快與您聯繫</p>
+      <div class="cf-field"><label>姓名</label><input type="text" id="cfName" placeholder="請輸入您的姓名"></div>
+      <div class="cf-field"><label>聯絡電話</label><input type="tel" id="cfPhone" placeholder="請輸入聯絡電話"></div>
+      <div class="cf-field"><label>Email（選填）</label><input type="email" id="cfEmail" placeholder="請輸入Email"></div>
+      <div class="cf-field"><label>諮詢內容</label><textarea id="cfMsg" placeholder="想了解的廠房廠地需求、預算或方便聯絡時間等"></textarea></div>
+      <button class="cf-submit" onclick="submitContactForm()">送出諮詢</button>
+      <p class="cf-note">送出後我們將盡快與您聯繫</p>
+    </div>
+
+    <div class="cinfo-card">
+      <h3>其他聯絡方式</h3>
+      <div class="cinfo-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <div><div class="lbl">公司電話</div><div class="val"><a href="tel:0423803560">04-2380-3560</a></div></div>
+      </div>
+      <div class="cinfo-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 17 13 17"/><polyline points="22 13 13 13"/><rect x="2" y="3" width="8" height="18" rx="1"/><path d="M10 8h12v13a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V8z"/><polyline points="6 8 6 3"/></svg>
+        <div><div class="lbl">傳真</div><div class="val">04-2380-3160</div></div>
+      </div>
+      <div class="cinfo-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><div class="lbl">公司地址</div><div class="val">臺中市南屯區益豐路四段91號</div></div>
+      </div>
+      <div class="cinfo-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <div><div class="lbl">主要聯絡人</div><div class="val">張現傑<br><span style="font-size:.74rem;font-weight:500;opacity:.78">工業地產部業務總監</span><br><a href="tel:0953909777">0953-909777</a></div></div>
+      </div>
+      <div class="cinfo-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <div><div class="lbl">電子郵件</div><div class="val" style="font-size:.85rem;"><a href="mailto:a.ruei.he@gmail.com">a.ruei.he@gmail.com</a></div></div>
+      </div>
+      <a href="https://line.me/ti/p/dTve7SZ48q" target="_blank" rel="noopener" class="cinfo-line-box">
+        <img src="assets/common/line-qr.png" alt="瑞禾開發 LINE 官方帳號 QR Code">
+        <div><div class="lbl">LINE 官方帳號</div><div class="val">掃描 QR Code 或點此加入好友</div></div>
+      </a>
+      <a href="tel:0423803560" class="cinfo-call">立即致電詢問</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 瑞禾不動產經紀股份有限公司（RUIHE Real Estate）・中臺灣工業不動產專業服務</p>
+  <p>臺中市南屯區益豐路四段91號 ｜ Tel: 04-2380-3560</p>
+</footer>
+
+<iframe name="hidden_iframe_contact" id="hidden_iframe_contact" style="display:none;"></iframe>
+<form id="contactForm" action="https://script.google.com/macros/s/AKfycbxRsrpw3dOrnQiv4JIrT4VgPSD-eoyJx-IL2K3xvG7jZ4WI9c4tyYXvUOX5YM2A2Drk9Q/exec" method="POST" target="hidden_iframe_contact" style="display:none;">
+  <input type="hidden" name="name" id="cfFName">
+  <input type="hidden" name="phone" id="cfFPhone">
+  <input type="hidden" name="email" id="cfFEmail">
+  <input type="hidden" name="msg" id="cfFMsg">
+  <input type="hidden" name="listingTitle" id="cfFTitle" value="聯絡我們頁面">
+  <input type="hidden" name="listingCode" id="cfFCode" value="">
+  <input type="hidden" name="sourceUrl" id="cfFUrl">
+</form>
+<script>
+function submitContactForm(){
+  var name=document.getElementById('cfName').value.trim();
+  var phone=document.getElementById('cfPhone').value.trim();
+  var email=document.getElementById('cfEmail').value.trim();
+  var msg=document.getElementById('cfMsg').value.trim();
+  if(!name || !phone){alert('請填寫姓名與聯絡電話');return;}
+  document.getElementById('cfFName').value=name;
+  document.getElementById('cfFPhone').value=phone;
+  document.getElementById('cfFEmail').value=email;
+  document.getElementById('cfFMsg').value=msg;
+  document.getElementById('cfFUrl').value=window.location.href;
+  document.getElementById('contactForm').submit();
+  document.querySelector('.cform-box').innerHTML =
+    '<div style="text-align:center;padding:24px 0;">' +
+    '<div style="font-size:2.6rem;">\u2705</div>' +
+    '<h2 style="margin-top:14px;">已送出！</h2>' +
+    '<p style="font-size:0.88rem;color:#5a6a6a;margin-top:10px;">我們已收到您的諮詢，會盡快與您聯繫。</p>' +
+    '<button class="cf-submit" style="margin-top:20px;" onclick="location.reload();">重新填寫</button>' +
+    '</div>';
+}
+document.getElementById('burger').addEventListener('click',()=>{
+  document.getElementById('nm').classList.toggle('open');
+});
+function toggleDropdown(e,el){
+  if(window.innerWidth<=900){
+    e.preventDefault();
+    el.parentElement.classList.toggle('open');
+    return false;
+  }
+}
+</script>
+<!-- SOCIAL FLOAT -->
+<style>
+.social-float{position:fixed;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:480;}
+.social-float .sf-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,0.28);transition:transform .18s ease;}
+.social-float .sf-btn:hover{transform:scale(1.1);}
+.social-float .sf-btn svg{width:20px;height:20px;}
+@media (max-width:640px){
+  .social-float{right:10px;gap:8px;}
+  .social-float .sf-btn{width:38px;height:38px;}
+  .social-float .sf-btn svg{width:17px;height:17px;}
+}
+</style>
+<div class="social-float" aria-label="追蹤瑞禾開發社群帳號">
+  <a href="https://line.me/ti/p/dTve7SZ48q" target="_blank" rel="noopener" aria-label="LINE" class="sf-btn" style="background:#06C755;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 5.94 2 10.7c0 4.27 3.63 7.85 8.53 8.53.33.07.79.22.9.5.1.26.06.66.03.92l-.14 1c-.04.26-.2 1.03.9.56 1.1-.47 5.93-3.49 8.09-5.98C21.8 14.5 22 12.65 22 10.7 22 5.94 17.52 2 12 2zm-3.6 11.9H6.9a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35s.35.16.35.35v4.7h1.15c.2 0 .35.16.35.35s-.15.35-.35.35zm1.9 0h-.35a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35h.35c.2 0 .35.16.35.35v5.05a.35.35 0 0 1-.35.35zm5.15 0a.35.35 0 0 1-.28-.14l-2.4-3.27v3.06a.35.35 0 0 1-.7 0V8.5c0-.16.1-.3.26-.34a.35.35 0 0 1 .38.13l2.4 3.27V8.5a.35.35 0 0 1 .7 0v5.05c0 .16-.1.3-.26.34a.34.34 0 0 1-.1.01zm3.85-4.35h-1.5v1.15h1.5c.2 0 .35.16.35.35s-.16.35-.35.35h-1.5v1.15h1.5c.2 0 .35.16.35.35s-.16.35-.35.35h-1.85a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35h1.85c.2 0 .35.16.35.35s-.16.35-.35.35z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ruei.he23801259" target="_blank" rel="noopener" aria-label="Instagram" class="sf-btn" style="background:radial-gradient(circle at 30% 110%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+  </a>
+  <a href="https://www.facebook.com/%E7%91%9E%E7%A6%BE%E9%96%8B%E7%99%BC-100067893450920/" target="_blank" rel="noopener" aria-label="Facebook" class="sf-btn" style="background:#1877F2;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+  </a>
+  <a href="https://www.tiktok.com/@a.ruei.he" target="_blank" rel="noopener" aria-label="TikTok" class="sf-btn" style="background:#010101;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>

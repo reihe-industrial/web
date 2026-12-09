@@ -3,8 +3,17 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>台中產業園區廠房廠地｜瑞禾不動產經紀股份有限公司</title>
+<title>台中產業園區廠房廠地買賣出租｜工業不動產專家｜瑞禾開發</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="台中產業園區廠房廠地買賣出租｜工業不動產專家｜瑞禾開發">
+<meta property="og:description" content="台中產業園區廠房廠地買賣租賃，位於台中市 西屯區/南屯區，面積約582公頃，1,243 家廠商進駐，瑞禾業務總監張現傑專責服務，提供物件媒合與進駐法規諮詢，歡迎來電洽詢。">
+<meta property="og:image" content="https://reihe-industrial.github.io/web/assets/common/brand-banner.jpg">
+<meta property="og:url" content="https://reihe-industrial.github.io/web/park-taichung.html">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="description" content="台中產業園區廠房廠地買賣租賃，位於台中市 西屯區/南屯區，面積約582公頃，1,243 家廠商進駐，瑞禾業務總監張現傑專責服務，提供物件媒合與進駐法規諮詢，歡迎來電洽詢。">
+<meta name="keywords" content="台中產業園區,台中產業園區廠房,台中產業園區土地,廠房買賣,廠房出租,工業用地,產業用地仲介,工業不動產專家,產業用地買賣,中臺灣工業地產,廠房仲介推薦">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -70,7 +79,9 @@ nav{position:sticky;top:0;z-index:200;background:#fff;height:72px;padding:0 5%;d
 /* 輪播 */
 .car-w{position:relative;}.car-out{overflow:hidden;border-radius:var(--r);}
 .car-tr{display:flex;gap:16px;transition:transform .42s cubic-bezier(0.4,0,.2,1);will-change:transform;}
-.cc{flex:0 0 calc(33.333% - 11px);background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--bd);box-shadow:var(--sh);transition:box-shadow .22s;}
+.cc{flex:0 0 calc(33.333% - 11px);background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--bd);box-shadow:var(--sh);transition:box-shadow .22s;scroll-margin-top:90px;}
+.cc:target{outline:3px solid var(--a);outline-offset:2px;animation:cc-flash 2s ease-out 1;}
+@keyframes cc-flash{0%{box-shadow:0 0 0 6px rgba(234,181,0,0.35);}100%{box-shadow:var(--sh);}}
 .cc:hover{box-shadow:var(--shh);}
 .ci2{height:170px;background:var(--gl);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
 .ci2 img{width:100%;height:100%;object-fit:cover;display:block;}
@@ -139,6 +150,22 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
 .reg-table th{background:var(--p,#1C5739);color:#fff;padding:8px 10px;text-align:left;font-size:0.78rem;}
 .reg-table td{padding:7px 10px;border-bottom:1px solid #e8f0eb;vertical-align:top;}
 .reg-table tr:nth-child(even) td{background:#f8fbf9;}
+
+.inq-overlay{display:none;position:fixed;inset:0;background:rgba(14,53,32,0.55);z-index:999;align-items:center;justify-content:center;padding:20px;}
+.inq-overlay.open{display:flex;}
+.inq-modal{background:#fff;border-radius:16px;padding:30px 28px;max-width:420px;width:100%;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.3);}
+.inq-close{position:absolute;top:14px;right:16px;background:none;border:none;font-size:1.4rem;color:#999;cursor:pointer;line-height:1;}
+.inq-close:hover{color:#333;}
+.inq-modal h3{font-size:1.15rem;color:var(--p);font-weight:800;margin-bottom:4px;}
+.inq-sub{font-size:0.8rem;color:#5a6a6a;margin-bottom:18px;}
+.inq-field{margin-bottom:13px;}
+.inq-field label{display:block;font-size:0.78rem;font-weight:700;color:#333;margin-bottom:5px;}
+.inq-field input,.inq-field textarea{width:100%;border:1px solid #deeae2;border-radius:8px;padding:9px 12px;font-size:0.88rem;font-family:inherit;color:#333;box-sizing:border-box;}
+.inq-field input:focus,.inq-field textarea:focus{outline:none;border-color:var(--p);}
+.inq-field textarea{resize:vertical;}
+.inq-submit{width:100%;background:var(--a);color:var(--p);font-size:0.95rem;font-weight:800;padding:12px;border:none;border-radius:50px;cursor:pointer;margin-top:6px;transition:transform .2s;}
+.inq-submit:hover{transform:translateY(-2px);}
+.inq-note{font-size:0.68rem;color:#5a6a6a;margin-top:10px;text-align:center;}
 </style>
 <script type="application/ld+json">
 {
@@ -160,11 +187,15 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
     <li><a href="#park-info">園區資訊</a></li>
     <li><a href="#park-map">園區位置</a></li>
     <li><a href="#carousel">物件展示</a></li>
+    <li><a href="search.html">物件搜尋</a></li>
     <li><a href="#contacts">負責窗口</a></li>
     <li><a href="#other-parks">其他園區</a></li>
   </ul>
   <a href="index.html" class="nav-back">← 返回首頁</a>
 </nav>
+
+
+<img src="assets/common/banner-park-detail.png" alt="產業園區介紹" style="width:100%;display:block;">
 
 <header class="hero">
   <div class="hero-inner">
@@ -330,14 +361,36 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
   <div class="car-w">
     <div class="car-out">
       <div class="car-tr" id="ct">
-        <div class="cc" data-listing-date="2026-05-01" data-months="12">
+        <div class="cc" id="Z1959723" data-listing-date="2027-02-28" data-months="1">
           <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L004/01.jpg" alt="台中工業區千坪廠房地形方正合法三照" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <img src="assets/listings/Z1959723/01.jpg" alt="專營｜台中工業區｜合法廠房" style="width:100%;height:100%;object-fit:cover;display:block;">
             <span style="position:absolute;top:10px;left:10px;background:#f4c542;color:#0f2d1e;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">園區物件</span>
             <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
           </div>
           <div class="cb2">
-            <h3>台中工業區千坪廠房地形方正合法三照</h3>
+            <h3>專營｜台中工業區｜合法廠房</h3>
+            <div class="cloc">台中市 西屯區</div>
+            <div class="csp">
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">250.65 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">301.11 坪</span></div>
+              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
+              <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
+            </div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 12,500 萬</div>
+            <div class="cbtns">
+              <a href="listing-Z1959723.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('專營｜台中工業區｜合法廠房','Z1959723');return false;" class="cbtn-p">詢問此物件</a>
+            </div>
+          </div>
+        </div>
+        <div class="cc" id="Z1959705" data-listing-date="2027-03-05" data-months="1">
+          <div class="ci2" style="position:relative;">
+            <img src="assets/listings/Z1959705/01.jpg" alt="台中工業區千坪廠房方正合法三照" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#f4c542;color:#0f2d1e;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">園區物件</span>
+            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
+          </div>
+          <div class="cb2">
+            <h3>台中工業區千坪廠房方正合法三照</h3>
             <div class="cloc">台中市 西屯區</div>
             <div class="csp">
               <div class="cs2"><span class="csl">土地坪數</span><span class="csv">1,067.22 坪</span></div>
@@ -345,126 +398,60 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
               <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
               <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
             </div>
-            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 54,900 萬</div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 54,900 萬</div>
             <div class="cbtns">
-              <a href="https://buy.yungching.com.tw/house/6801177" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
+              <a href="listing-Z1959705.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('台中工業區千坪廠房方正合法三照','Z1959705');return false;" class="cbtn-p">詢問此物件</a>
             </div>
           </div>
         </div>
-        <div class="cc" data-listing-date="2026-05-01" data-months="12">
+        <div class="cc" id="Z1959713" data-listing-date="2027-07-15" data-months="1">
           <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L002/01.jpg" alt="台中工業區老闆白手起家三照廠房割愛釋出" style="width:100%;height:100%;object-fit:cover;display:block;">
-            <span style="position:absolute;top:10px;left:10px;background:#f4c542;color:#0f2d1e;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">園區物件</span>
-            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
-          </div>
-          <div class="cb2">
-            <h3>台中工業區老闆白手起家三照廠房割愛釋出</h3>
-            <div class="cloc">台中市 西屯區</div>
-            <div class="csp">
-              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">724.49 坪</span></div>
-              <div class="cs2"><span class="csl">建坪</span><span class="csv">158.70 坪</span></div>
-              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
-              <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
-            </div>
-            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 43,400 萬</div>
-            <div class="cbtns">
-              <a href="https://buy.yungching.com.tw/house/7114995" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
-            </div>
-          </div>
-        </div>
-        <div class="cc" data-listing-date="2026-05-01" data-months="12">
-          <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L013/01.jpg" alt="關連三照合法美廠房（專/可配）" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <img src="assets/listings/Z1959713/01.jpg" alt="大里工業區核心｜大地坪稀有廠辦" style="width:100%;height:100%;object-fit:cover;display:block;">
             <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
             <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
           </div>
           <div class="cb2">
-            <h3>關連三照合法美廠房（專/可配）</h3>
-            <div class="cloc">台中市 梧棲區</div>
+            <h3>大里工業區核心｜大地坪稀有廠辦</h3>
+            <div class="cloc">台中市 大里區</div>
             <div class="csp">
-              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">786.50 坪</span></div>
-              <div class="cs2"><span class="csl">建坪</span><span class="csv">765.77 坪</span></div>
-              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
-              <div class="cs2"><span class="csl">使用分區</span><span class="csv">工業區（關連工業區）</span></div>
-            </div>
-            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 28,300 萬</div>
-            <div class="cbtns">
-              <a href="https://houseai.azurewebsites.net/House/TLtcmH3" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
-            </div>
-          </div>
-        </div>
-        <div class="cc" data-listing-date="2026-05-01" data-months="12">
-          <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L006/01.jpg" alt="大甲幼獅工業區｜合法SRC稀有廠房" style="width:100%;height:100%;object-fit:cover;display:block;">
-            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
-            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
-          </div>
-          <div class="cb2">
-            <h3>大甲幼獅工業區｜合法SRC稀有廠房</h3>
-            <div class="cloc">台中市 大甲區</div>
-            <div class="csp">
-              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">725.70 坪</span></div>
-              <div class="cs2"><span class="csl">建坪</span><span class="csv">1,033.16 坪</span></div>
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">636.94 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">585.51 坪</span></div>
               <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
               <div class="cs2"><span class="csl">使用分區</span><span class="csv">工業區丁種建築用地</span></div>
             </div>
-            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 30,000 萬</div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 29,800 萬</div>
             <div class="cbtns">
-              <a href="https://buy.yungching.com.tw/house/7295547" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
+              <a href="listing-Z1959713.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('大里工業區核心｜大地坪稀有廠辦','Z1959713');return false;" class="cbtn-p">詢問此物件</a>
             </div>
           </div>
         </div>
-        <div class="cc" data-listing-date="2026-05-01" data-months="12">
+        <div class="cc" id="Z1959714" data-listing-date="2027-07-15" data-months="1">
           <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L005/01.jpg" alt="正30米雅潭路千坪乙工廠房" style="width:100%;height:100%;object-fit:cover;display:block;">
-            <span style="position:absolute;top:10px;left:10px;background:#2196f3;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">周邊推薦</span>
+            <img src="assets/listings/Z1959714/01.jpg" alt="大里工業區核心｜高效企業廠辦" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
             <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
           </div>
           <div class="cb2">
-            <h3>正30米雅潭路千坪乙工廠房</h3>
-            <div class="cloc">台中市 大雅區</div>
+            <h3>大里工業區核心｜高效企業廠辦</h3>
+            <div class="cloc">台中市 大里區</div>
             <div class="csp">
-              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">1,129.89 坪</span></div>
-              <div class="cs2"><span class="csl">建坪</span><span class="csv">756.16 坪</span></div>
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">454.89 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">859.74 坪</span></div>
               <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
-              <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
+              <div class="cs2"><span class="csl">使用分區</span><span class="csv">工業區丁種建築用地</span></div>
             </div>
-            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 64,140 萬</div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 31,800 萬</div>
             <div class="cbtns">
-              <a href="https://buy.yungching.com.tw/house/7307691" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
+              <a href="listing-Z1959714.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('大里工業區核心｜高效企業廠辦','Z1959714');return false;" class="cbtn-p">詢問此物件</a>
             </div>
           </div>
         </div>
-        <div class="cc" data-listing-date="2026-05-01" data-months="12">
+        <div class="cc" id="Z1959710" data-listing-date="2027-07-14" data-months="1">
           <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L003/01.jpg" alt="丁建｜國道四號旁廠房" style="width:100%;height:100%;object-fit:cover;display:block;">
-            <span style="position:absolute;top:10px;left:10px;background:#2196f3;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">周邊推薦</span>
-            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
-          </div>
-          <div class="cb2">
-            <h3>丁建｜國道四號旁廠房</h3>
-            <div class="cloc">台中市 潭子區</div>
-            <div class="csp">
-              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">2,676.94 坪</span></div>
-              <div class="cs2"><span class="csl">建坪</span><span class="csv">4,379.11 坪</span></div>
-              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
-              <div class="cs2"><span class="csl">使用分區</span><span class="csv">特定農業區丁種建築用地</span></div>
-            </div>
-            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 120,000 萬</div>
-            <div class="cbtns">
-              <a href="https://buy.yungching.com.tw/house/7036154" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
-            </div>
-          </div>
-        </div>
-        <div class="cc" data-listing-date="2026-09-03" data-months="12">
-          <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L016/01.jpg" alt="大里產業園區大面寬千坪企業總部" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <img src="assets/listings/Z1959710/01.jpg" alt="大里產業園區大面寬千坪企業總部" style="width:100%;height:100%;object-fit:cover;display:block;">
             <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
             <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
           </div>
@@ -479,85 +466,63 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
             </div>
             <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 39,800 萬</div>
             <div class="cbtns">
-              <a href="https://www.hbhousing.com.tw/detail?sn=RS96703" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
+              <a href="listing-Z1959710.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('大里產業園區大面寬千坪企業總部','Z1959710');return false;" class="cbtn-p">詢問此物件</a>
             </div>
           </div>
         </div>
-        <div class="cc" data-listing-date="2026-09-03" data-months="12">
+        <div class="cc" id="Z1959716" data-listing-date="2027-07-12" data-months="1">
           <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L017/01.jpg" alt="大里工業區核心高效企業廠辦" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <img src="assets/listings/Z1959716/01.jpg" alt="大里工業區鋼骨丁建大廠房" style="width:100%;height:100%;object-fit:cover;display:block;">
             <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
             <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
           </div>
           <div class="cb2">
-            <h3>大里工業區核心高效企業廠辦</h3>
+            <h3>大里工業區鋼骨丁建大廠房</h3>
             <div class="cloc">台中市 大里區</div>
             <div class="csp">
-              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">454.89 坪</span></div>
-              <div class="cs2"><span class="csl">建坪</span><span class="csv">859.74 坪</span></div>
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">470.13 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">927.52 坪</span></div>
               <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
               <div class="cs2"><span class="csl">使用分區</span><span class="csv">工業區丁種建築用地</span></div>
             </div>
-            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 31,800 萬</div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 32,500 萬</div>
             <div class="cbtns">
-              <a href="https://www.hbhousing.com.tw/detail?sn=RS96688" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
+              <a href="listing-Z1959716.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('大里工業區鋼骨丁建大廠房','Z1959716');return false;" class="cbtn-p">詢問此物件</a>
             </div>
           </div>
         </div>
-        <div class="cc" data-listing-date="2026-09-03" data-months="12">
+        <div class="cc" id="Z1959698" data-listing-date="2027-07-12" data-months="1">
           <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L019/01.jpg" alt="大里工業區核心大地坪稀有廠辦" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <img src="assets/listings/Z1959698/01.jpg" alt="大雅乙工三照廠房｜天車雙貨梯" style="width:100%;height:100%;object-fit:cover;display:block;">
             <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
             <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
           </div>
           <div class="cb2">
-            <h3>大里工業區核心大地坪稀有廠辦</h3>
-            <div class="cloc">台中市 大里區</div>
-            <div class="csp">
-              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">636.94 坪</span></div>
-              <div class="cs2"><span class="csl">建坪</span><span class="csv">585.51 坪</span></div>
-              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
-              <div class="cs2"><span class="csl">使用分區</span><span class="csv">工業區丁種建築用地</span></div>
-            </div>
-            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 29,800 萬</div>
-            <div class="cbtns">
-              <a href="https://www.hbhousing.com.tw/detail?sn=RS96640" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
-            </div>
-          </div>
-        </div>
-        <div class="cc" data-listing-date="2026-09-03" data-months="12">
-          <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L018/01.jpg" alt="大雅乙工三照廠房天車雙貨梯" style="width:100%;height:100%;object-fit:cover;display:block;">
-            <span style="position:absolute;top:10px;left:10px;background:#2196f3;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">周邊推薦</span>
-            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
-          </div>
-          <div class="cb2">
-            <h3>大雅乙工三照廠房天車雙貨梯</h3>
+            <h3>大雅乙工三照廠房｜天車雙貨梯</h3>
             <div class="cloc">台中市 大雅區</div>
             <div class="csp">
               <div class="cs2"><span class="csl">土地坪數</span><span class="csv">521.21 坪</span></div>
-              <div class="cs2"><span class="csl">建坪</span><span class="csv">1,011.68 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">1,011.67 坪</span></div>
               <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
               <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
             </div>
             <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 38,000 萬</div>
             <div class="cbtns">
-              <a href="https://www.hbhousing.com.tw/detail?sn=RS96503" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
+              <a href="listing-Z1959698.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('大雅乙工三照廠房｜天車雙貨梯','Z1959698');return false;" class="cbtn-p">詢問此物件</a>
             </div>
           </div>
         </div>
-        <div class="cc" data-listing-date="2026-09-03" data-months="12">
+        <div class="cc" id="Z1959696" data-listing-date="2026-11-30" data-months="1">
           <div class="ci2" style="position:relative;">
-            <img src="assets/listings/L020/01.jpg" alt="太平永平路乙種工業廠辦" style="width:100%;height:100%;object-fit:cover;display:block;">
-            <span style="position:absolute;top:10px;left:10px;background:#2196f3;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">周邊推薦</span>
+            <img src="assets/listings/Z1959696/01.jpg" alt="太平永平路｜乙種工業廠辦" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
             <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
           </div>
           <div class="cb2">
-            <h3>太平永平路乙種工業廠辦</h3>
+            <h3>太平永平路｜乙種工業廠辦</h3>
             <div class="cloc">台中市 太平區</div>
             <div class="csp">
               <div class="cs2"><span class="csl">土地坪數</span><span class="csv">198.74 坪</span></div>
@@ -567,8 +532,140 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
             </div>
             <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 7,888 萬</div>
             <div class="cbtns">
-              <a href="https://www.hbhousing.com.tw/detail?sn=RS96589" target="_blank" class="cbtn-s">詳細介紹</a>
-              <a href="#contacts" class="cbtn-p">詢問此物件</a>
+              <a href="listing-Z1959696.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('太平永平路｜乙種工業廠辦','Z1959696');return false;" class="cbtn-p">詢問此物件</a>
+            </div>
+          </div>
+        </div>
+        <div class="cc" id="Z1959756" data-listing-date="2027-06-13" data-months="1">
+          <div class="ci2" style="position:relative;">
+            <img src="assets/listings/Z1959756/01.jpg" alt="專營龍井乙工茄投段廠辦住三合一" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
+            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
+          </div>
+          <div class="cb2">
+            <h3>專營龍井乙工茄投段廠辦住三合一</h3>
+            <div class="cloc">台中市 龍井區</div>
+            <div class="csp">
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">381.15 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">217.52 坪</span></div>
+              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
+              <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
+            </div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 11,680 萬</div>
+            <div class="cbtns">
+              <a href="listing-Z1959756.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('專營龍井乙工茄投段廠辦住三合一','Z1959756');return false;" class="cbtn-p">詢問此物件</a>
+            </div>
+          </div>
+        </div>
+        <div class="cc" id="Z1959666" data-listing-date="2027-06-07" data-months="1">
+          <div class="ci2" style="position:relative;">
+            <img src="assets/listings/Z1959666/01.jpg" alt="專營/關連工業區/全新挑高廠房" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
+            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
+          </div>
+          <div class="cb2">
+            <h3>專營/關連工業區/全新挑高廠房</h3>
+            <div class="cloc">台中市 梧棲區</div>
+            <div class="csp">
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">694.54 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">374.00 坪</span></div>
+              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
+              <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
+            </div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 25,860 萬</div>
+            <div class="cbtns">
+              <a href="listing-Z1959666.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('專營/關連工業區/全新挑高廠房','Z1959666');return false;" class="cbtn-p">詢問此物件</a>
+            </div>
+          </div>
+        </div>
+        <div class="cc" id="A1428903" data-listing-date="2026-11-30" data-months="1">
+          <div class="ci2" style="position:relative;">
+            <img src="assets/listings/A1428903/01.jpg" alt="專約｜關連三照合法美廠房發發發" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
+            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
+          </div>
+          <div class="cb2">
+            <h3>專約｜關連三照合法美廠房發發發</h3>
+            <div class="cloc">台中市 梧棲區</div>
+            <div class="csp">
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">786.50 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">765.77 坪</span></div>
+              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
+              <div class="cs2"><span class="csl">使用分區</span><span class="csv">關連工業區</span></div>
+            </div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 28,300 萬</div>
+            <div class="cbtns">
+              <a href="listing-A1428903.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('專約｜關連三照合法美廠房發發發','A1428903');return false;" class="cbtn-p">詢問此物件</a>
+            </div>
+          </div>
+        </div>
+        <div class="cc" id="R306232" data-listing-date="2027-01-28" data-months="1">
+          <div class="ci2" style="position:relative;">
+            <img src="assets/listings/R306232/01.jpg" alt="霧峰農會酒莊旁臨25米路工業地" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
+            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
+          </div>
+          <div class="cb2">
+            <h3>霧峰農會酒莊旁臨25米路工業地</h3>
+            <div class="cloc">台中市 霧峰區</div>
+            <div class="csp">
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">340.03 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">—</span></div>
+              <div class="cs2"><span class="csl">物件類型</span><span class="csv">純土地</span></div>
+              <div class="cs2"><span class="csl">使用分區</span><span class="csv">特定農業區丁種建築用地</span></div>
+            </div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 10,912 萬</div>
+            <div class="cbtns">
+              <a href="listing-R306232.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('霧峰農會酒莊旁臨25米路工業地','R306232');return false;" class="cbtn-p">詢問此物件</a>
+            </div>
+          </div>
+        </div>
+        <div class="cc" id="P185825" data-listing-date="2027-05-30" data-months="1">
+          <div class="ci2" style="position:relative;">
+            <img src="assets/listings/P185825/01.jpg" alt="台中霧峰｜工業用地｜吉峰路乙工" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
+            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
+          </div>
+          <div class="cb2">
+            <h3>台中霧峰｜工業用地｜吉峰路乙工</h3>
+            <div class="cloc">台中市 霧峰區</div>
+            <div class="csp">
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">95.41 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">—</span></div>
+              <div class="cs2"><span class="csl">物件類型</span><span class="csv">純土地</span></div>
+              <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
+            </div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 2,880 萬</div>
+            <div class="cbtns">
+              <a href="listing-P185825.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('台中霧峰｜工業用地｜吉峰路乙工','P185825');return false;" class="cbtn-p">詢問此物件</a>
+            </div>
+          </div>
+        </div>
+        <div class="cc" id="Z1959700" data-listing-date="2026-11-30" data-months="1">
+          <div class="ci2" style="position:relative;">
+            <img src="assets/listings/Z1959700/01.jpg" alt="台中工業區廠房.使用空間大.價" style="width:100%;height:100%;object-fit:cover;display:block;">
+            <span style="position:absolute;top:10px;left:10px;background:#4caf50;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">鄰近物件</span>
+            <span style="position:absolute;top:10px;right:10px;background:#d84315;color:#fff;font-size:0.65rem;font-weight:800;padding:3px 10px;border-radius:4px;letter-spacing:.04em;">出售中</span>
+          </div>
+          <div class="cb2">
+            <h3>台中工業區廠房.使用空間大.價</h3>
+            <div class="cloc">台中市 西屯區</div>
+            <div class="csp">
+              <div class="cs2"><span class="csl">土地坪數</span><span class="csv">251.61 坪</span></div>
+              <div class="cs2"><span class="csl">建坪</span><span class="csv">83.61 坪</span></div>
+              <div class="cs2"><span class="csl">物件類型</span><span class="csv">土地及廠房</span></div>
+              <div class="cs2"><span class="csl">使用分區</span><span class="csv">乙種工業區</span></div>
+            </div>
+            <div class="cpr"><small style="font-size:0.65rem;color:#999;font-weight:500;display:block;margin-bottom:2px;">總價</small>NT$ 11,322 萬</div>
+            <div class="cbtns">
+              <a href="listing-Z1959700.html" class="cbtn-s">詳細介紹</a>
+              <a href="#" onclick="openInquiry('台中工業區廠房.使用空間大.價','Z1959700');return false;" class="cbtn-p">詢問此物件</a>
             </div>
           </div>
         </div>
@@ -658,5 +755,91 @@ document.getElementById('burger').addEventListener('click',()=>{document.getElem
   });
 })();
 </script>
+<iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+<form id="inqForm" action="https://script.google.com/macros/s/AKfycbxRsrpw3dOrnQiv4JIrT4VgPSD-eoyJx-IL2K3xvG7jZ4WI9c4tyYXvUOX5YM2A2Drk9Q/exec" method="POST" target="hidden_iframe" style="display:none;">
+  <input type="hidden" name="name" id="fName">
+  <input type="hidden" name="phone" id="fPhone">
+  <input type="hidden" name="email" id="fEmail">
+  <input type="hidden" name="msg" id="fMsg">
+  <input type="hidden" name="listingTitle" id="fTitle">
+  <input type="hidden" name="listingCode" id="fCode">
+  <input type="hidden" name="sourceUrl" id="fUrl">
+</form>
+<div class="inq-overlay" id="inqModal">
+  <div class="inq-modal">
+    <button class="inq-close" onclick="closeInquiry()">&times;</button>
+    <h3>線上留言詢問</h3>
+    <p class="inq-sub" id="inqSub">物件：</p>
+    <div class="inq-field"><label>姓名</label><input type="text" id="inqName" placeholder="請輸入您的姓名"></div>
+    <div class="inq-field"><label>聯絡電話</label><input type="tel" id="inqPhone" placeholder="請輸入聯絡電話"></div>
+    <div class="inq-field"><label>Email（選填）</label><input type="email" id="inqEmail" placeholder="請輸入Email"></div>
+    <div class="inq-field"><label>留言內容</label><textarea id="inqMsg" rows="4" placeholder="想了解的細節、方便看屋時間等"></textarea></div>
+    <button class="inq-submit" onclick="submitInquiry()">送出詢問</button>
+    <p class="inq-note">送出後將開啟您的郵件軟體，確認內容後點擊寄出即可</p>
+  </div>
+</div>
+<script>
+var inqTitle = '';
+var inqCode = '';
+function openInquiry(title, code){
+  inqTitle = title;
+  inqCode = code || '';
+  document.getElementById('inqSub').textContent = '物件：' + title;
+  document.getElementById('inqModal').classList.add('open');
+}
+function closeInquiry(){document.getElementById('inqModal').classList.remove('open');}
+function showInquirySuccess(){
+  document.querySelector('#inqModal .inq-modal').innerHTML =
+    '<div style="text-align:center;padding:16px 0;">' +
+    '<div style="font-size:2.4rem;">\u2705</div>' +
+    '<h3 style="margin-top:12px;">\u5df2\u9001\u51fa\uff01</h3>' +
+    '<p style="font-size:0.85rem;color:#5a6a6a;margin-top:8px;">\u6211\u5011\u5df2\u6536\u5230\u60a8\u7684\u8a62\u554f\uff0c\u6703\u76e1\u5feb\u8207\u60a8\u806f\u7d61\u3002</p>' +
+    '<button class="inq-submit" style="margin-top:18px;" onclick="closeInquiry();setTimeout(function(){location.reload();},300);">\u95dc\u9589</button>' +
+    '</div>';
+}
+function submitInquiry(){
+  var name=document.getElementById('inqName').value.trim();
+  var phone=document.getElementById('inqPhone').value.trim();
+  var email=document.getElementById('inqEmail').value.trim();
+  var msg=document.getElementById('inqMsg').value.trim();
+  if(!name || !phone){alert('請填寫姓名與聯絡電話');return;}
+  document.getElementById('fName').value=name;
+  document.getElementById('fPhone').value=phone;
+  document.getElementById('fEmail').value=email;
+  document.getElementById('fMsg').value=msg;
+  document.getElementById('fTitle').value=inqTitle;
+  document.getElementById('fCode').value=inqCode;
+  document.getElementById('fUrl').value=window.location.href;
+  document.getElementById('inqForm').submit();
+  showInquirySuccess();
+}
+</script>
+<!-- SOCIAL FLOAT -->
+<style>
+.social-float{position:fixed;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:480;}
+.social-float .sf-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,0.28);transition:transform .18s ease;}
+.social-float .sf-btn:hover{transform:scale(1.1);}
+.social-float .sf-btn svg{width:20px;height:20px;}
+@media (max-width:640px){
+  .social-float{right:10px;gap:8px;}
+  .social-float .sf-btn{width:38px;height:38px;}
+  .social-float .sf-btn svg{width:17px;height:17px;}
+}
+</style>
+<div class="social-float" aria-label="追蹤瑞禾開發社群帳號">
+  <a href="https://line.me/ti/p/dTve7SZ48q" target="_blank" rel="noopener" aria-label="LINE" class="sf-btn" style="background:#06C755;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 5.94 2 10.7c0 4.27 3.63 7.85 8.53 8.53.33.07.79.22.9.5.1.26.06.66.03.92l-.14 1c-.04.26-.2 1.03.9.56 1.1-.47 5.93-3.49 8.09-5.98C21.8 14.5 22 12.65 22 10.7 22 5.94 17.52 2 12 2zm-3.6 11.9H6.9a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35s.35.16.35.35v4.7h1.15c.2 0 .35.16.35.35s-.15.35-.35.35zm1.9 0h-.35a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35h.35c.2 0 .35.16.35.35v5.05a.35.35 0 0 1-.35.35zm5.15 0a.35.35 0 0 1-.28-.14l-2.4-3.27v3.06a.35.35 0 0 1-.7 0V8.5c0-.16.1-.3.26-.34a.35.35 0 0 1 .38.13l2.4 3.27V8.5a.35.35 0 0 1 .7 0v5.05c0 .16-.1.3-.26.34a.34.34 0 0 1-.1.01zm3.85-4.35h-1.5v1.15h1.5c.2 0 .35.16.35.35s-.16.35-.35.35h-1.5v1.15h1.5c.2 0 .35.16.35.35s-.16.35-.35.35h-1.85a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35h1.85c.2 0 .35.16.35.35s-.16.35-.35.35z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ruei.he23801259" target="_blank" rel="noopener" aria-label="Instagram" class="sf-btn" style="background:radial-gradient(circle at 30% 110%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+  </a>
+  <a href="https://www.facebook.com/%E7%91%9E%E7%A6%BE%E9%96%8B%E7%99%BC-100067893450920/" target="_blank" rel="noopener" aria-label="Facebook" class="sf-btn" style="background:#1877F2;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+  </a>
+  <a href="https://www.tiktok.com/@a.ruei.he" target="_blank" rel="noopener" aria-label="TikTok" class="sf-btn" style="background:#010101;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+  </a>
+</div>
+
 </body>
 </html>

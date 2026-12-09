@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>產業園區介紹｜19個中台灣工業用地園區總覽 瑞禾開發</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="產業園區介紹｜19個中台灣工業用地園區總覽 瑞禾開發">
+<meta property="og:description" content="瑞禾開發服務橫跨苗栗、台中、彰化、南投四縣市，共19個產業園區，園區基本資料、廠商家數、主要產業類型一覽，點選卡片查看各園區完整介紹與物件。">
+<meta property="og:image" content="https://reihe-industrial.github.io/web/assets/common/brand-banner.jpg">
+<meta property="og:url" content="https://reihe-industrial.github.io/web/parks.html">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="description" content="瑞禾開發服務橫跨苗栗、台中、彰化、南投四縣市，共19個產業園區，園區基本資料、廠商家數、主要產業類型一覽，點選卡片查看各園區完整介紹與物件。">
+<meta name="keywords" content="中台灣產業園區,工業區總覽,台中產業園區,彰化產業園區,苗栗產業園區,南投產業園區">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;background:#fff;color:#1a2635;line-height:1.75;}
+:root{
+  --p:#1C5739;--pd:#0e3520;--a:#EAB500;--ad:#c99a00;
+  --gm:#2a7a52;--gl:#AFC89D;--bg:#f5f8f6;--bd:#deeae2;
+  --tx:#1a2635;--muted:#5a6a6a;--w:#fff;--r:12px;
+  --sh:0 2px 12px rgba(28,87,57,0.08);--shh:0 10px 32px rgba(28,87,57,0.16);
+}
+nav{position:sticky;top:0;z-index:200;background:#fff;height:68px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;box-shadow:0 1px 0 var(--bd),0 2px 12px rgba(0,0,0,0.06);}
+.nav-logo{height:42px;width:auto;display:block;}
+.nav-menu{display:flex;gap:0;list-style:none;}
+.nav-menu a{display:block;padding:8px 13px;color:var(--muted);text-decoration:none;font-size:0.84rem;font-weight:500;border-radius:6px;transition:all .18s;}
+.nav-menu a:hover{color:var(--p);background:var(--bg);}
+.nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--a);color:var(--p);font-size:0.83rem;font-weight:800;padding:8px 18px;border-radius:8px;text-decoration:none;transition:all .18s;}
+.nav-cta:hover{background:var(--ad);}
+.nav-burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;}
+.nav-burger span{display:block;width:22px;height:2px;background:var(--muted);border-radius:2px;}
+
+.sec{padding:44px 5%;}
+.sec.alt{background:var(--bg);}
+.sl{display:inline-block;background:var(--gl);color:var(--p);font-size:0.68rem;font-weight:700;padding:3px 13px;border-radius:50px;letter-spacing:.08em;margin-bottom:9px;}
+.st{font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--p);font-weight:800;margin-bottom:8px;}
+.dv{width:40px;height:3px;background:var(--a);border-radius:2px;margin:10px 0 26px;}
+
+.about-hero{max-width:900px;margin:0 auto 8px;text-align:center;padding:40px 5% 8px;}
+.about-hero h1{font-size:clamp(1.6rem,3.6vw,2.4rem);color:var(--pd);font-weight:800;line-height:1.3;}
+.about-hero h1 .accent{color:var(--ad);}
+.about-hero .tag{font-size:1rem;color:var(--p);font-weight:700;margin-top:10px;}
+.about-hero .desc{font-size:0.92rem;color:var(--muted);margin-top:14px;max-width:560px;margin-left:auto;margin-right:auto;}
+
+.atext-wrap{max-width:760px;margin:0 auto;}
+.atext p{font-size:0.92rem;line-height:1.95;color:var(--tx);margin-bottom:14px;}
+.bq{border-left:3px solid var(--a);padding:12px 18px;background:var(--bg);border-radius:0 9px 9px 0;font-size:0.9rem;font-style:italic;color:var(--p);font-weight:600;margin:18px 0;line-height:1.65;}
+
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:980px;margin:0 auto;}
+.svc-card{background:#fff;border:1px solid var(--bd);border-radius:16px;overflow:hidden;box-shadow:var(--sh);transition:transform .22s,box-shadow .22s;}
+.svc-card:hover{transform:translateY(-3px);box-shadow:var(--shh);}
+.svc-photo{position:relative;height:150px;}
+.svc-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+.svc-icon{position:absolute;left:18px;bottom:-24px;width:52px;height:52px;border-radius:50%;background:var(--pd);border:3px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh);}
+.svc-icon svg{width:24px;height:24px;stroke:var(--a);}
+.svc-body{padding:34px 22px 22px;}
+.svc-body h3{font-size:1.05rem;color:var(--pd);font-weight:800;margin-bottom:4px;}
+.svc-body .sub{font-size:0.82rem;color:var(--ad);font-weight:700;margin-bottom:12px;}
+.svc-body ul{list-style:none;}
+.svc-body li{font-size:0.83rem;color:var(--muted);padding:4px 0 4px 16px;position:relative;line-height:1.6;}
+.svc-body li::before{content:'';position:absolute;left:0;top:12px;width:6px;height:6px;background:var(--a);border-radius:50%;}
+
+.csr-box{background:var(--bg);border-radius:var(--r);padding:24px 28px;border:1px solid var(--bd);max-width:760px;margin:0 auto;}
+.csr-box h3{font-size:0.9rem;color:var(--p);font-weight:700;margin-bottom:8px;}
+.csr-box p{font-size:0.85rem;line-height:1.85;color:var(--tx);}
+
+.reg-table{max-width:760px;margin:0 auto;border-collapse:collapse;width:100%;font-size:0.84rem;}
+.reg-table tr{border-bottom:1px solid var(--bd);}
+.reg-table td{padding:11px 4px;vertical-align:top;}
+.reg-table td:first-child{color:var(--muted);font-weight:600;width:150px;white-space:nowrap;}
+.reg-table td:last-child{color:var(--tx);}
+
+.contact-strip{background:var(--pd);color:#fff;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:center;padding:20px 5%;font-size:0.92rem;font-weight:600;}
+.contact-strip a{color:#fff;text-decoration:none;}
+.contact-strip .ci{display:flex;align-items:center;gap:9px;}
+.contact-strip svg{width:18px;height:18px;stroke:var(--a);}
+
+footer{background:#0a2516;color:rgba(255,255,255,0.42);text-align:center;padding:20px 5%;font-size:0.77rem;line-height:1.8;}
+footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
+
+@media(max-width:760px){.svc-grid{grid-template-columns:1fr;}.nav-menu{display:none;}}
+
+.has-dropdown{position:relative;}
+.has-dropdown > a::after{content:' ▾';font-size:0.65em;opacity:0.6;}
+.dropdown{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--bd);border-radius:12px;box-shadow:var(--shh);padding:20px 22px;gap:26px;grid-template-columns:repeat(4,132px);z-index:300;}
+.has-dropdown:hover .dropdown{display:grid;}
+.dd-title{font-size:0.66rem;font-weight:800;color:var(--ad);letter-spacing:.08em;margin-bottom:9px;}
+.dropdown a{display:block;font-size:0.82rem;color:var(--tx);text-decoration:none;padding:4px 0;white-space:nowrap;}
+.dropdown a:hover{color:var(--p);font-weight:700;}
+@media(max-width:900px){.dropdown{grid-template-columns:repeat(2,1fr);position:static;transform:none;display:none;box-shadow:none;border:none;padding:8px 0 8px 16px;}
+.has-dropdown.open .dropdown{display:grid;}
+.has-dropdown > a::after{display:none;}}
+</style>
+<style>
+
+.pk-hero{max-width:820px;margin:0 auto;text-align:center;padding:40px 5% 10px;}
+.pk-hero h1{font-size:clamp(1.6rem,3.6vw,2.3rem);color:var(--pd);font-weight:800;line-height:1.3;}
+.pk-hero .desc{font-size:0.92rem;color:var(--muted);margin-top:14px;max-width:600px;margin-left:auto;margin-right:auto;}
+.pk-map-wrap{max-width:1100px;margin:0 auto 8px;text-align:center;}
+.pk-map-wrap img{width:100%;border-radius:10px;display:block;}
+.pk-map-link{display:inline-flex;align-items:center;gap:6px;font-size:0.82rem;color:var(--p);font-weight:700;text-decoration:none;margin-top:10px;}
+.pk-map-link:hover{color:var(--ad);}
+.pk-jump{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:800px;margin:22px auto 0;}
+.pk-jump a{font-size:0.82rem;font-weight:700;color:var(--p);background:var(--bg);border:1px solid var(--bd);padding:7px 18px;border-radius:20px;text-decoration:none;transition:all .15s;}
+.pk-jump a:hover{background:var(--p);color:#fff;border-color:var(--p);}
+.pk-section{padding-top:30px;padding-bottom:10px;scroll-margin-top:84px;}
+.pk-county-title{max-width:1150px;margin:0 auto 20px;font-size:1.3rem;font-weight:800;color:var(--pd);display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--bd);padding-bottom:12px;}
+.pk-count{font-size:0.78rem;font-weight:600;color:var(--muted);}
+.pk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:900px;margin:0 auto;}
+@media(max-width:640px){.pk-grid{grid-template-columns:1fr;}}
+.pk-card{background:#fff;border:1px solid var(--bd);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:block;box-shadow:var(--sh);transition:transform .2s,box-shadow .2s;}
+.pk-card:hover{transform:translateY(-3px);box-shadow:var(--shh);}
+.pk-photo{position:relative;height:190px;background:var(--bg);}
+.pk-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+.pk-tag{position:absolute;top:10px;left:10px;background:var(--a);color:var(--pd);font-size:0.63rem;font-weight:800;padding:3px 10px;border-radius:20px;}
+.pk-body{padding:15px 17px;}
+.pk-body h3{font-size:1rem;font-weight:800;color:var(--pd);margin-bottom:5px;}
+.pk-loc{font-size:0.74rem;color:var(--muted);margin-bottom:10px;}
+.pk-stats{display:flex;gap:14px;font-size:0.78rem;color:var(--p);font-weight:700;margin-bottom:8px;}
+.pk-ind{font-size:0.7rem;color:var(--muted);line-height:1.6;}
+
+</style>
+</head>
+<body>
+
+<nav id="top">
+  <a href="index.html"><img src="assets/common/logo.png" alt="瑞禾不動產經紀股份有限公司" class="nav-logo"></a>
+  <button class="nav-burger" id="burger" aria-label="選單"><span></span><span></span><span></span></button>
+  <ul class="nav-menu" id="nm">
+    <li><a href="about.html">關於我們</a></li>
+    <li><a href="search.html">物件搜尋</a></li>
+    <li><a href="performance.html">媒合實績</a></li>
+    <li class="has-dropdown">
+      <a href="parks.html" onclick="return toggleDropdown(event,this)">服務園區</a>
+      <div class="dropdown">
+        <div class="dd-col"><div class="dd-title">台中市</div>
+          <a href="park-taichung.html">台中產業園區</a>
+          <a href="park-dali.html">大里產業園區</a>
+          <a href="park-software.html">台中軟體園區</a>
+          <a href="park-taichungport-rel.html">台中港關連園區</a>
+          <a href="park-taichungport-tech.html">台中港科技園區</a>
+          <a href="park-dajia.html">大甲幼獅園區</a>
+          <a href="park-tanzi.html">潭子科技園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">彰化縣</div>
+          <a href="park-zhangbin.html">彰濱產業園區</a>
+          <a href="park-fangyuan.html">芳苑產業園區</a>
+          <a href="park-fuxing.html">福興產業園區</a>
+          <a href="park-pitou.html">埤頭產業園區</a>
+          <a href="park-quanxing.html">全興產業園區</a>
+          <a href="park-shetou.html">社頭織襪園區</a>
+          <a href="park-tianzhong.html">田中產業園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">苗栗縣</div>
+          <a href="park-tongluo.html">銅鑼產業園區</a>
+          <a href="park-toufen.html">頭份產業園區</a>
+          <a href="park-zhunan.html">竹南產業園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">南投縣</div>
+          <a href="park-nangang.html">南崗產業園區</a>
+          <a href="park-zhushan.html">竹山產業園區</a>
+        </div>
+      </div>
+    </li>
+    <li><a href="organization.html">組織架構</a></li>
+    <li><a href="industry-news.html">產業動態</a></li>
+    <li><a href="faq.html">常見問題</a></li>
+    <li><a href="contact.html">聯絡我們</a></li>
+  </ul>
+  <a href="contact.html#form" class="nav-cta">立即詢問</a>
+</nav>
+
+<div class="pk-hero">
+  <span class="sl">SERVICE AREAS</span>
+  <h1>產業園區介紹</h1>
+  <p class="desc">瑞禾開發服務橫跨苗栗・臺中・彰化・南投四縣市，涵蓋19個產業園區，點選下方卡片查看各園區基本資料、主要產業類型與目前上架物件。</p>
+</div>
+
+<div class="pk-map-wrap">
+  <a href="#pk-台中市" aria-label="查看園區列表">
+    <img src="assets/common/map-distribution.png" alt="台灣中區工業區分布圖">
+  </a>
+  <div class="pk-jump">
+    <a href="#pk-台中市">台中市（7）</a>
+    <a href="#pk-彰化縣">彰化縣（7）</a>
+    <a href="#pk-苗栗縣">苗栗縣（3）</a>
+    <a href="#pk-南投縣">南投縣（2）</a>
+  </div>
+</div>
+
+<section class="sec pk-section" id="pk-台中市">
+  <h2 class="pk-county-title">台中市<span class="pk-count">7 個園區</span></h2>
+  <div class="pk-grid">
+    <a href="park-dajia.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/dajia/1.png" alt="大甲幼獅產業園區" loading="lazy"><span class="pk-tag">台中市</span></div>
+      <div class="pk-body">
+        <h3>大甲幼獅產業園區</h3>
+        <div class="pk-loc">台中市 大甲區</div>
+        <div class="pk-stats"><span>218.47 公頃</span><span>280 家</span></div>
+        <div class="pk-ind">精密機械　金屬製品　橡塑膠　電子零件</div>
+      </div>
+    </a>
+    <a href="park-dali.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/dali/1.png" alt="大里產業園區" loading="lazy"><span class="pk-tag">台中市</span></div>
+      <div class="pk-body">
+        <h3>大里產業園區</h3>
+        <div class="pk-loc">台中市 大里區</div>
+        <div class="pk-stats"><span>77.21 公頃</span><span>289 家</span></div>
+        <div class="pk-ind">金屬製品　機械設備　電子零組件　化工</div>
+      </div>
+    </a>
+    <a href="park-software.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/software/1.png" alt="台中軟體園區" loading="lazy"><span class="pk-tag">台中市</span></div>
+      <div class="pk-body">
+        <h3>台中軟體園區</h3>
+        <div class="pk-loc">台中市 南屯區</div>
+        <div class="pk-stats"><span>4.96 公頃</span><span>129 家</span></div>
+        <div class="pk-ind">軟體開發　資訊服務　數位內容　新創</div>
+      </div>
+    </a>
+    <a href="park-taichung.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/taichung/1.png" alt="台中產業園區" loading="lazy"><span class="pk-tag">台中市</span></div>
+      <div class="pk-body">
+        <h3>台中產業園區</h3>
+        <div class="pk-loc">台中市 西屯區/南屯區</div>
+        <div class="pk-stats"><span>581.8265 公頃</span><span>1,243 家</span></div>
+        <div class="pk-ind">光電　精密機械　電子零組件　傳統製造</div>
+      </div>
+    </a>
+    <a href="park-taichungport-rel.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/taichungport-rel/1.png" alt="台中港關連產業園區" loading="lazy"><span class="pk-tag">台中市</span></div>
+      <div class="pk-body">
+        <h3>台中港關連產業園區</h3>
+        <div class="pk-loc">台中市 梧棲區</div>
+        <div class="pk-stats"><span>142.8 公頃</span><span>120 家</span></div>
+        <div class="pk-ind">金屬製品　機械　食品　塑膠</div>
+      </div>
+    </a>
+    <a href="park-taichungport-tech.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/taichungport-tech/1.png" alt="臺中港科技產業園區" loading="lazy"><span class="pk-tag">台中市</span></div>
+      <div class="pk-body">
+        <h3>臺中港科技產業園區</h3>
+        <div class="pk-loc">台中市 梧棲區</div>
+        <div class="pk-stats"><span>177.28 公頃</span><span>159 家</span></div>
+        <div class="pk-ind">精密電子　光學　倉儲轉運　加工重整</div>
+      </div>
+    </a>
+    <a href="park-tanzi.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/tanzi/1.png" alt="潭子科技產業園區" loading="lazy"><span class="pk-tag">台中市</span></div>
+      <div class="pk-body">
+        <h3>潭子科技產業園區</h3>
+        <div class="pk-loc">台中市 潭子區</div>
+        <div class="pk-stats"><span>26.12 公頃</span><span>41 家</span></div>
+        <div class="pk-ind">電子零組件　光學製品　精密機械</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="sec pk-section" id="pk-彰化縣">
+  <h2 class="pk-county-title">彰化縣<span class="pk-count">7 個園區</span></h2>
+  <div class="pk-grid">
+    <a href="park-fangyuan.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/fangyuan/1.png" alt="芳苑產業園區" loading="lazy"><span class="pk-tag">彰化縣</span></div>
+      <div class="pk-body">
+        <h3>芳苑產業園區</h3>
+        <div class="pk-loc">彰化縣 芳苑鄉</div>
+        <div class="pk-stats"><span>162 公頃</span><span>118 家</span></div>
+        <div class="pk-ind">金屬製品　機械設備　塑橡膠　漁產加工</div>
+      </div>
+    </a>
+    <a href="park-fuxing.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/fuxing/1.png" alt="福興產業園區" loading="lazy"><span class="pk-tag">彰化縣</span></div>
+      <div class="pk-body">
+        <h3>福興產業園區</h3>
+        <div class="pk-loc">彰化縣 福興鄉</div>
+        <div class="pk-stats"><span>43 公頃</span><span>55 家</span></div>
+        <div class="pk-ind">金屬　機械　紡織　化工</div>
+      </div>
+    </a>
+    <a href="park-pitou.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/pitou/1.png" alt="埤頭產業園區" loading="lazy"><span class="pk-tag">彰化縣</span></div>
+      <div class="pk-body">
+        <h3>埤頭產業園區</h3>
+        <div class="pk-loc">彰化縣 埤頭鄉</div>
+        <div class="pk-stats"><span>18 公頃</span><span>32 家</span></div>
+        <div class="pk-ind">機械製造　金屬　食品加工</div>
+      </div>
+    </a>
+    <a href="park-quanxing.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/quanxing/1.png" alt="全興產業園區" loading="lazy"><span class="pk-tag">彰化縣</span></div>
+      <div class="pk-body">
+        <h3>全興產業園區</h3>
+        <div class="pk-loc">彰化縣 和美鎮/伸港鄉</div>
+        <div class="pk-stats"><span>246 公頃</span><span>159 家</span></div>
+        <div class="pk-ind">電子零組件　金屬製品　機械設備　化工</div>
+      </div>
+    </a>
+    <a href="park-shetou.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/shetou/1.png" alt="社頭織襪產業園區" loading="lazy"><span class="pk-tag">彰化縣</span></div>
+      <div class="pk-body">
+        <h3>社頭織襪產業園區</h3>
+        <div class="pk-loc">彰化縣 社頭鄉</div>
+        <div class="pk-stats"><span>7.49 公頃</span><span>26 家</span></div>
+        <div class="pk-ind">織襪業　紡織　成衣</div>
+      </div>
+    </a>
+    <a href="park-tianzhong.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/tianzhong/1.png" alt="田中產業園區" loading="lazy"><span class="pk-tag">彰化縣</span></div>
+      <div class="pk-body">
+        <h3>田中產業園區</h3>
+        <div class="pk-loc">彰化縣 田中鎮</div>
+        <div class="pk-stats"><span>28 公頃</span><span>70 家</span></div>
+        <div class="pk-ind">金屬製品　機械　食品加工　建材</div>
+      </div>
+    </a>
+    <a href="park-zhangbin.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/zhangbin/1.png" alt="彰濱產業園區" loading="lazy"><span class="pk-tag">彰化縣</span></div>
+      <div class="pk-body">
+        <h3>彰濱產業園區</h3>
+        <div class="pk-loc">彰化縣 鹿港鎮/線西鄉/伸港鄉</div>
+        <div class="pk-stats"><span>3,643 公頃</span><span>1,109 家</span></div>
+        <div class="pk-ind">金屬製品　化學原材料　基本金屬　電力供應</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="sec pk-section" id="pk-苗栗縣">
+  <h2 class="pk-county-title">苗栗縣<span class="pk-count">3 個園區</span></h2>
+  <div class="pk-grid">
+    <a href="park-tongluo.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/tongluo/1.png" alt="銅鑼產業園區" loading="lazy"><span class="pk-tag">苗栗縣</span></div>
+      <div class="pk-body">
+        <h3>銅鑼產業園區</h3>
+        <div class="pk-loc">苗栗縣 銅鑼鄉</div>
+        <div class="pk-stats"><span>50.84 公頃</span><span>76 家</span></div>
+        <div class="pk-ind">機械設備　電子業　傳統製造</div>
+      </div>
+    </a>
+    <a href="park-toufen.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/toufen/1.png" alt="頭份產業園區" loading="lazy"><span class="pk-tag">苗栗縣</span></div>
+      <div class="pk-body">
+        <h3>頭份產業園區</h3>
+        <div class="pk-loc">苗栗縣 頭份市</div>
+        <div class="pk-stats"><span>93.8 公頃</span><span>16 家</span></div>
+        <div class="pk-ind">陶瓷　木器　機械　電子</div>
+      </div>
+    </a>
+    <a href="park-zhunan.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/zhunan/1.png" alt="竹南產業園區" loading="lazy"><span class="pk-tag">苗栗縣</span></div>
+      <div class="pk-body">
+        <h3>竹南產業園區</h3>
+        <div class="pk-loc">苗栗縣 竹南鎮</div>
+        <div class="pk-stats"><span>76.3 公頃</span><span>52 家</span></div>
+        <div class="pk-ind">食品加工　電子零組件　紡織　化工</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="sec pk-section" id="pk-南投縣">
+  <h2 class="pk-county-title">南投縣<span class="pk-count">2 個園區</span></h2>
+  <div class="pk-grid">
+    <a href="park-nangang.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/nangang/1.png" alt="南崗產業園區" loading="lazy"><span class="pk-tag">南投縣</span></div>
+      <div class="pk-body">
+        <h3>南崗產業園區</h3>
+        <div class="pk-loc">南投縣 南投市</div>
+        <div class="pk-stats"><span>412 公頃</span><span>518 家</span></div>
+        <div class="pk-ind">金屬製品　機械設備　食品加工　電子零件</div>
+      </div>
+    </a>
+    <a href="park-zhushan.html" class="pk-card">
+      <div class="pk-photo"><img src="assets/parks/zhushan/1.png" alt="竹山產業園區" loading="lazy"><span class="pk-tag">南投縣</span></div>
+      <div class="pk-body">
+        <h3>竹山產業園區</h3>
+        <div class="pk-loc">南投縣 竹山鎮</div>
+        <div class="pk-stats"><span>22.06 公頃</span><span>69 家</span></div>
+        <div class="pk-ind">食品加工　木竹製品　農產品加工　觀光工廠</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 瑞禾不動產經紀股份有限公司（RUIHE Real Estate）・中臺灣工業不動產專業服務</p>
+  <p>臺中市南屯區益豐路四段91號 ｜ Tel: 04-2380-3560</p>
+</footer>
+
+<script>
+document.getElementById('burger').addEventListener('click',()=>{
+  document.getElementById('nm').classList.toggle('open');
+});
+function toggleDropdown(e,el){
+  if(window.innerWidth<=900){
+    e.preventDefault();
+    el.parentElement.classList.toggle('open');
+    return false;
+  }
+}
+</script>
+<!-- SOCIAL FLOAT -->
+<style>
+.social-float{position:fixed;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:480;}
+.social-float .sf-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,0.28);transition:transform .18s ease;}
+.social-float .sf-btn:hover{transform:scale(1.1);}
+.social-float .sf-btn svg{width:20px;height:20px;}
+@media (max-width:640px){
+  .social-float{right:10px;gap:8px;}
+  .social-float .sf-btn{width:38px;height:38px;}
+  .social-float .sf-btn svg{width:17px;height:17px;}
+}
+</style>
+<div class="social-float" aria-label="追蹤瑞禾開發社群帳號">
+  <a href="https://line.me/ti/p/dTve7SZ48q" target="_blank" rel="noopener" aria-label="LINE" class="sf-btn" style="background:#06C755;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 5.94 2 10.7c0 4.27 3.63 7.85 8.53 8.53.33.07.79.22.9.5.1.26.06.66.03.92l-.14 1c-.04.26-.2 1.03.9.56 1.1-.47 5.93-3.49 8.09-5.98C21.8 14.5 22 12.65 22 10.7 22 5.94 17.52 2 12 2zm-3.6 11.9H6.9a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35s.35.16.35.35v4.7h1.15c.2 0 .35.16.35.35s-.15.35-.35.35zm1.9 0h-.35a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35h.35c.2 0 .35.16.35.35v5.05a.35.35 0 0 1-.35.35zm5.15 0a.35.35 0 0 1-.28-.14l-2.4-3.27v3.06a.35.35 0 0 1-.7 0V8.5c0-.16.1-.3.26-.34a.35.35 0 0 1 .38.13l2.4 3.27V8.5a.35.35 0 0 1 .7 0v5.05c0 .16-.1.3-.26.34a.34.34 0 0 1-.1.01zm3.85-4.35h-1.5v1.15h1.5c.2 0 .35.16.35.35s-.16.35-.35.35h-1.5v1.15h1.5c.2 0 .35.16.35.35s-.16.35-.35.35h-1.85a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35h1.85c.2 0 .35.16.35.35s-.16.35-.35.35z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ruei.he23801259" target="_blank" rel="noopener" aria-label="Instagram" class="sf-btn" style="background:radial-gradient(circle at 30% 110%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+  </a>
+  <a href="https://www.facebook.com/%E7%91%9E%E7%A6%BE%E9%96%8B%E7%99%BC-100067893450920/" target="_blank" rel="noopener" aria-label="Facebook" class="sf-btn" style="background:#1877F2;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+  </a>
+  <a href="https://www.tiktok.com/@a.ruei.he" target="_blank" rel="noopener" aria-label="TikTok" class="sf-btn" style="background:#010101;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+  </a>
+</div>
+
+
+
+</body>
+</html>

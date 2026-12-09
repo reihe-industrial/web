@@ -4,8 +4,17 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>台中彰化苗栗南投廠房廠地仲介｜瑞禾不動產</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="台中彰化苗栗南投廠房廠地仲介｜瑞禾不動產">
+<meta property="og:description" content="瑞禾不動產經紀股份有限公司深耕苗栗、臺中、彰化、南投四大工業聚落，提供廠房廠地買賣、租賃、設廠選址媒合服務，涵蓋19個產業園區。">
+<meta property="og:image" content="https://reihe-industrial.github.io/web/assets/common/brand-banner.jpg">
+<meta property="og:url" content="https://reihe-industrial.github.io/web/index.html">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="google-site-verification" content="0aHCSk24qdDeEzo1_1n3rlIUYVWBPkZZbp2hXtmFGzo" />
-<meta name="description" content="瑞禾不動產經紀股份有限公司深耕苗栗、臺中、彰化、南投四大工業聚落，提供廠房廠地買賣、租賃、設廠選址媒合服務，涵蓋19個產業園區，8年連續承接經濟部產業用地媒合專案。">
+<meta name="description" content="瑞禾不動產經紀股份有限公司深耕苗栗、臺中、彰化、南投四大工業聚落，提供廠房廠地買賣、租賃、設廠選址媒合服務，涵蓋19個產業園區。">
+<meta name="keywords" content="工業地,廠房買賣,廠房出租,產業園區,台中工業地,彰化工業地,苗栗工業地,南投工業地,工業用地仲介,瑞禾不動產,瑞禾開發">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
@@ -55,6 +64,36 @@ nav{position:sticky;top:0;z-index:200;background:#fff;height:68px;padding:0 5%;d
 .nav-burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px;}
 .nav-burger span{display:block;width:22px;height:2px;background:var(--muted);border-radius:2px;}
 
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;max-width:1100px;margin:0 auto;}
+.news-card{background:#fff;border:1px solid var(--bd);border-radius:var(--r);padding:20px 22px;box-shadow:var(--sh);transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;}
+.news-card:hover{transform:translateY(-3px);box-shadow:var(--shh);}
+.news-meta{display:flex;align-items:center;gap:8px;font-size:0.68rem;color:var(--muted);margin-bottom:9px;}
+.news-src{background:var(--gl);color:var(--p);font-weight:700;padding:2px 10px;border-radius:20px;}
+.news-card h3{font-size:0.96rem;color:var(--pd);font-weight:800;line-height:1.5;margin-bottom:9px;}
+.news-card p{font-size:0.8rem;color:var(--tx);line-height:1.75;flex:1;margin-bottom:12px;}
+.news-link{align-self:flex-start;font-size:0.76rem;font-weight:700;color:var(--p);text-decoration:none;}
+.news-link:hover{color:var(--ad);}
+
+/* FEATURED LISTINGS */
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:26px;max-width:1150px;margin:0 auto;}
+.feat-card{background:#fff;border:1px solid var(--bd);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:block;box-shadow:var(--sh);transition:transform .22s,box-shadow .22s;}
+.feat-card:hover{transform:translateY(-4px);box-shadow:var(--shh);}
+.feat-photo{position:relative;height:240px;}
+.feat-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+.feat-tag{position:absolute;top:10px;left:10px;background:var(--a);color:var(--pd);font-size:0.68rem;font-weight:800;padding:4px 12px;border-radius:20px;}
+.feat-body{padding:20px 22px;}
+.feat-body h3{font-size:1.05rem;color:var(--pd);font-weight:800;line-height:1.5;margin-bottom:8px;}
+.feat-loc{font-size:0.82rem;color:var(--muted);}
+
+/* CASE STUDY WITH PHOTO */
+.case-photo-card{display:grid;grid-template-columns:1fr 1.3fr;gap:0;max-width:900px;margin:30px auto 0;background:var(--bg);border:1px solid var(--bd);border-radius:16px;overflow:hidden;}
+.case-photo-card img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px;}
+.case-photo-text{padding:24px 26px;}
+.case-photo-text .tag{display:inline-block;background:var(--a);color:var(--pd);font-size:0.68rem;font-weight:800;padding:3px 12px;border-radius:20px;margin-bottom:10px;}
+.case-photo-text h3{font-size:1.02rem;color:var(--pd);font-weight:800;margin-bottom:10px;}
+.case-photo-text p{font-size:0.83rem;color:var(--tx);line-height:1.8;margin-bottom:8px;}
+@media(max-width:700px){.case-photo-card{grid-template-columns:1fr;}.case-photo-card img{min-height:200px;}}
+
 /* HERO */
 .hero{background:linear-gradient(140deg,var(--pd) 0%,var(--p) 55%,var(--gm) 100%);color:#fff;padding:80px 5% 72px;text-align:center;position:relative;overflow:hidden;}
 .hero::before{content:'';position:absolute;top:-100px;right:-100px;width:420px;height:420px;background:rgba(255,255,255,0.03);border-radius:50%;pointer-events:none;}
@@ -68,6 +107,14 @@ nav{position:sticky;top:0;z-index:200;background:#fff;height:68px;padding:0 5%;d
 .btn-w{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#fff;font-size:0.93rem;font-weight:600;padding:11px 24px;border-radius:50px;border:1.5px solid rgba(255,255,255,0.38);text-decoration:none;transition:all .2s;}
 .btn-w:hover{background:rgba(255,255,255,0.1);border-color:#fff;}
 .hero-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:48px;}
+.hsearch{max-width:900px;margin:36px auto 0;background:#fff;border-radius:14px;padding:20px 22px;box-shadow:0 16px 40px rgba(0,0,0,0.25);}
+.hsearch-fields{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;}
+.hsf{display:flex;flex-direction:column;gap:6px;flex:1;min-width:150px;text-align:left;}
+.hsf label{font-size:0.72rem;font-weight:700;color:var(--muted);}
+.hsf select{padding:10px;border:1px solid var(--bd);border-radius:8px;font-size:0.85rem;font-family:inherit;background:#f8faf8;color:var(--tx);}
+.hsearch-btn{background:var(--a);color:var(--pd);font-weight:800;font-size:0.9rem;padding:11px 26px;border:none;border-radius:8px;cursor:pointer;white-space:nowrap;transition:background .2s;}
+.hsearch-btn:hover{background:var(--ad);}
+@media(max-width:640px){.hsf{flex:0 0 100%;}.hsearch{padding:16px;}}
 .hs{background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.15);border-radius:var(--r);padding:16px 22px;text-align:center;min-width:120px;}
 .hs .n{display:block;font-size:1.6rem;font-weight:800;color:var(--a);line-height:1;}
 .hs .l{font-size:0.68rem;color:rgba(255,255,255,0.7);margin-top:5px;}
@@ -82,7 +129,7 @@ nav{position:sticky;top:0;z-index:200;background:#fff;height:68px;padding:0 5%;d
 .dv{width:40px;height:3px;background:var(--a);border-radius:2px;margin:10px 0 26px;}
 
 /* ABOUT */
-.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px;}
+.kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:40px;}
 .kpi{background:#fff;border:1px solid var(--bd);border-radius:var(--r);padding:22px 16px;text-align:center;}
 .kpi .kn{display:block;font-size:1.7rem;font-weight:800;color:var(--a);line-height:1;}
 .kpi .ku{font-size:0.85rem;}
@@ -226,6 +273,33 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
   .parks-grid-4{grid-template-columns:repeat(2,1fr);}
   .kpi-row{grid-template-columns:repeat(2,1fr);}
 }
+
+.has-dropdown{position:relative;}
+.has-dropdown > a::after{content:' ▾';font-size:0.65em;opacity:0.6;}
+.dropdown{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--bd);border-radius:12px;box-shadow:var(--shh);padding:20px 22px;gap:26px;grid-template-columns:repeat(4,132px);z-index:300;}
+.has-dropdown:hover .dropdown{display:grid;}
+.dd-title{font-size:0.66rem;font-weight:800;color:var(--ad);letter-spacing:.08em;margin-bottom:9px;}
+.dropdown a{display:block;font-size:0.82rem;color:var(--tx);text-decoration:none;padding:4px 0;white-space:nowrap;}
+.dropdown a:hover{color:var(--p);font-weight:700;}
+@media(max-width:900px){.dropdown{grid-template-columns:repeat(2,1fr);position:static;transform:none;display:none;box-shadow:none;border:none;padding:8px 0 8px 16px;}
+.has-dropdown.open .dropdown{display:grid;}
+.has-dropdown > a::after{display:none;}}
+
+.inq-overlay{display:none;position:fixed;inset:0;background:rgba(14,53,32,0.55);z-index:999;align-items:center;justify-content:center;padding:20px;}
+.inq-overlay.open{display:flex;}
+.inq-modal{background:#fff;border-radius:16px;padding:30px 28px;max-width:420px;width:100%;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.3);}
+.inq-close{position:absolute;top:14px;right:16px;background:none;border:none;font-size:1.4rem;color:#999;cursor:pointer;line-height:1;}
+.inq-close:hover{color:#333;}
+.inq-modal h3{font-size:1.15rem;color:var(--p);font-weight:800;margin-bottom:4px;}
+.inq-sub{font-size:0.8rem;color:#5a6a6a;margin-bottom:18px;}
+.inq-field{margin-bottom:13px;}
+.inq-field label{display:block;font-size:0.78rem;font-weight:700;color:#333;margin-bottom:5px;}
+.inq-field input,.inq-field textarea{width:100%;border:1px solid #deeae2;border-radius:8px;padding:9px 12px;font-size:0.88rem;font-family:inherit;color:#333;box-sizing:border-box;}
+.inq-field input:focus,.inq-field textarea:focus{outline:none;border-color:var(--p);}
+.inq-field textarea{resize:vertical;}
+.inq-submit{width:100%;background:var(--a);color:var(--p);font-size:0.95rem;font-weight:800;padding:12px;border:none;border-radius:50px;cursor:pointer;margin-top:6px;transition:transform .2s;}
+.inq-submit:hover{transform:translateY(-2px);}
+.inq-note{font-size:0.68rem;color:#5a6a6a;margin-top:10px;text-align:center;}
 </style>
 </head>
 <body>
@@ -247,297 +321,302 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
   <a href="#top"><img src="assets/common/logo.png" alt="瑞禾不動產經紀股份有限公司" class="nav-logo"></a>
   <button class="nav-burger" id="burger" aria-label="選單"><span></span><span></span><span></span></button>
   <ul class="nav-menu" id="nm">
-    <li><a href="#about">關於我們</a></li>
-    <li><a href="#performance">媒合實績</a></li>
+    <li><a href="about.html">關於我們</a></li>
+    <li><a href="search.html">物件搜尋</a></li>
+    <li><a href="performance.html">媒合實績</a></li>
     <li><a href="#services">服務內容</a></li>
-    <li><a href="#overview">服務園區</a></li>
-    <li><a href="#org">組織架構</a></li>
-    <li><a href="#team">負責窗口</a></li>
-    <li><a href="#contact">聯絡我們</a></li>
+    <li class="has-dropdown">
+      <a href="parks.html" onclick="return toggleDropdown(event,this)">服務園區</a>
+      <div class="dropdown">
+        <div class="dd-col"><div class="dd-title">台中市</div>
+          <a href="park-taichung.html">台中產業園區</a>
+          <a href="park-dali.html">大里產業園區</a>
+          <a href="park-software.html">台中軟體園區</a>
+          <a href="park-taichungport-rel.html">台中港關連園區</a>
+          <a href="park-taichungport-tech.html">台中港科技園區</a>
+          <a href="park-dajia.html">大甲幼獅園區</a>
+          <a href="park-tanzi.html">潭子科技園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">彰化縣</div>
+          <a href="park-zhangbin.html">彰濱產業園區</a>
+          <a href="park-fangyuan.html">芳苑產業園區</a>
+          <a href="park-fuxing.html">福興產業園區</a>
+          <a href="park-pitou.html">埤頭產業園區</a>
+          <a href="park-quanxing.html">全興產業園區</a>
+          <a href="park-shetou.html">社頭織襪園區</a>
+          <a href="park-tianzhong.html">田中產業園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">苗栗縣</div>
+          <a href="park-tongluo.html">銅鑼產業園區</a>
+          <a href="park-toufen.html">頭份產業園區</a>
+          <a href="park-zhunan.html">竹南產業園區</a>
+        </div>
+        <div class="dd-col"><div class="dd-title">南投縣</div>
+          <a href="park-nangang.html">南崗產業園區</a>
+          <a href="park-zhushan.html">竹山產業園區</a>
+        </div>
+      </div>
+    </li>
+    <li><a href="organization.html">組織架構</a></li>
+    <li><a href="industry-news.html">產業動態</a></li>
+    <li><a href="faq.html">常見問題</a></li>
+    <li><a href="contact.html">聯絡我們</a></li>
   </ul>
-  <a href="#contact" class="nav-cta">立即詢問</a>
+  <a href="contact.html#form" class="nav-cta">立即詢問</a>
 </nav>
 
+<img src="assets/common/brand-banner.jpg" alt="瑞禾開發｜精準投資，從選對土地開始" style="width:100%;display:block;">
+
 <!-- HERO -->
-<header class="hero">
-  <div class="hero-label">深耕苗栗・台中・彰化・南投｜工業地產專業服務</div>
-  <h1>19個產業園區<br>廠房・廠地 買賣租賃媒合</h1>
-  <p>深耕苗栗、臺中、彰化、南投四大行政區，由專業團隊協助您快速找到最適合的工業不動產</p>
+<header class="hero" style="padding-top:36px;">
   <div class="hbtns">
     <a href="#overview" class="btn-a">瀏覽所有園區</a>
-    <a href="#contact" class="btn-w">聯絡我們</a>
+    <a href="contact.html#form" class="btn-w">聯絡我們</a>
   </div>
-  <div class="hero-stats">
-    <div class="hs"><span class="n">19</span><span class="l">個產業園區</span></div>
-    <div class="hs"><span class="n">7+</span><span class="l">成功媒合開發案</span></div>
-    <div class="hs"><span class="n">14位</span><span class="l">專業團隊</span></div>
-    <div class="hs"><span class="n">8年</span><span class="l">連續承接經濟部專案</span></div>
+
+  <div class="hsearch">
+    <div class="hsearch-fields">
+      <div class="hsf">
+        <label>地區</label>
+        <select id="hfCounty">
+          <option value="">全部縣市</option>
+          <option value="苗栗縣">苗栗縣</option>
+          <option value="台中市">台中市</option>
+          <option value="彰化縣">彰化縣</option>
+          <option value="南投縣">南投縣</option>
+        </select>
+      </div>
+      <div class="hsf">
+        <label>物件類型</label>
+        <select id="hfType">
+          <option value="">全部類型</option>
+          <option value="廠房">廠房</option>
+          <option value="土地">土地</option>
+        </select>
+      </div>
+      <div class="hsf">
+        <label>總價範圍</label>
+        <select id="hfPrice">
+          <option value="">不限</option>
+          <option value="0-10000">1億以下</option>
+          <option value="10000-30000">1億～3億</option>
+          <option value="30000-50000">3億～5億</option>
+          <option value="50000-999999">5億以上</option>
+        </select>
+      </div>
+      <button class="hsearch-btn" onclick="goSearch()">🔍 搜尋物件</button>
+    </div>
   </div>
 </header>
 
 <div class="sec-divider"></div>
 
-<!-- ABOUT -->
+<!-- ABOUT (teaser) -->
 <section class="sec" id="about">
   <span class="sl">ABOUT US</span>
   <h2 class="st">關於瑞禾</h2>
   <div class="dv"></div>
-  <p class="ss">以團隊專業執行力，協助客戶排除行政門檻，迅速掌握投資契機</p>
-
   <div class="kpi-row">
-    <div class="kpi"><span class="kn">8<span class="ku">年</span></span><div class="kl">連續承接經濟部<br>產業用地媒合案</div></div>
     <div class="kpi"><span class="kn">6<span class="ku">+</span></span><div class="kl">成功媒合<br>產業用地開發案</div></div>
     <div class="kpi"><span class="kn">16,869</span><div class="kl">m² 累計活化<br>閒置土地面積</div></div>
     <div class="kpi"><span class="kn">4<span class="ku">縣市</span></span><div class="kl">服務範圍<br>苗中彰投</div></div>
   </div>
-
-  <div class="about-body">
-    <div class="atext">
-      <p>瑞禾不動產經紀股份有限公司自成立以來，始終秉持「專業、誠信、務實」的經營理念，長期深耕於工業地產與產業用地媒合領域。我們深知產業用地不僅是企業發展的基石，更是推動臺灣產業轉型與區域經濟成長的核心。</p>
-      <p>本團隊深耕中臺灣工業地產，以專業知識分工取代傳統單兵作戰，結合豐富實務經驗，專注於中部地區之產業運作。我們不只是單純的不動產仲介角色，更定位為產業發展之執行推手，致力於搭建行政部門、地主與廠商間之溝通平台。</p>
-      <p>在執行實績方面，本團隊近年累計成功媒合逾6件產業用地開發案，總計活化閒置土地面積達16,869平方公尺，曾協助優乃克、聯強國際、爭鮮、歐客佬國際等指標性企業完成設廠選址、用地取得或閒置廠區處分、招租等業務。</p>
-      <div class="bq">「在現行法令框架下，以團隊專業執行力協助客戶排除行政門檻，迅速掌握投資契機。」</div>
-      <div class="stags">
-        <a class="stag" href="#overview" onclick="gotoCounty('苗栗')">苗栗縣</a>
-        <a class="stag" href="#overview" onclick="gotoCounty('台中')">臺中市</a>
-        <a class="stag" href="#overview" onclick="gotoCounty('彰化')">彰化縣</a>
-        <a class="stag" href="#overview" onclick="gotoCounty('南投')">南投縣</a>
-      </div>
-    </div>
-    <div class="apanel">
-      <h3>服務範疇</h3>
-      <ul class="svc-list">
-        <li><span class="chk">✓</span><span>廠房・產業用地 買賣媒合</span></li>
-        <li><span class="chk">✓</span><span>廠房・廠地 租賃仲介</span></li>
-        <li><span class="chk">✓</span><span>企業設廠選址評估</span></li>
-        <li><span class="chk">✓</span><span>工業用地法規諮詢</span></li>
-        <li><span class="chk">✓</span><span>市地重劃開發媒合</span></li>
-        <li><span class="chk">✓</span><span>土地使用分區變更協助</span></li>
-        <li><span class="chk">✓</span><span>區段徵收與整合開發規劃</span></li>
-      </ul>
-    </div>
-  </div>
-  <div class="csr-box">
-    <h3>企業社會責任</h3>
-    <p>本公司將企業社會責任視為核心競爭力，秉持「人才為服務之本」理念，長期投入資源建構健康、平等且具激勵性之職場環境。已建置完整之內部控制與風險管理制度，所有專案執行人員均具備國家級專業證照，並另行委請專業法律顧問提供即時法務諮詢與審查支援。</p>
-  </div>
+  <p class="ss" style="max-width:640px;">瑞禾開發成立於2021年，深耕土地開發、房屋買賣與工業地廠房媒合，以第一線市場經驗協助客戶精準判斷、穩健決策。</p>
+  <a href="about.html" class="btn-a" style="display:inline-flex;">了解更多公司介紹</a>
 </section>
 
 <div class="sec-divider"></div>
 
 <div class="sec-divider"></div>
 
-<!-- OVERVIEW - 架構圖 -->
+<div class="sec-divider"></div>
+
+<!-- FEATURED LISTINGS -->
+<section class="sec alt" id="featured">
+  <span class="sl">FEATURED LISTINGS</span>
+  <h2 class="st">精選物件</h2>
+  <div class="dv"></div>
+  <p class="ss">來自19個產業園區的熱門廠房廠地，點選查看完整資訊</p>
+  <div class="feat-grid">
+    <a href="listing-Z1959705.html" class="feat-card">
+      <div class="feat-photo"><span class="feat-tag">台中產業園區</span><img src="assets/listings/Z1959705/01.jpg" alt="台中工業區千坪廠房方正合法三照"></div>
+      <div class="feat-body"><h3>台中工業區千坪廠房方正合法三照</h3><div class="feat-loc">台中市西屯區</div></div>
+    </a>
+    <a href="listing-Z1959710.html" class="feat-card">
+      <div class="feat-photo"><span class="feat-tag">大里產業園區</span><img src="assets/listings/Z1959710/01.jpg" alt="大里產業園區大面寬千坪企業總部"></div>
+      <div class="feat-body"><h3>大里產業園區大面寬千坪企業總部</h3><div class="feat-loc">台中市大里區</div></div>
+    </a>
+    <a href="listing-Z1959716.html" class="feat-card">
+      <div class="feat-photo"><span class="feat-tag">大里產業園區</span><img src="assets/listings/Z1959716/01.jpg" alt="大里工業區鋼骨丁建大廠房"></div>
+      <div class="feat-body"><h3>大里工業區鋼骨丁建大廠房</h3><div class="feat-loc">台中市大里區</div></div>
+    </a>
+    <a href="listing-Z1959755.html" class="feat-card">
+      <div class="feat-photo"><span class="feat-tag">頭份產業園區</span><img src="assets/listings/Z1959755/01.jpg" alt="頭份工業區合法優質廠房｜配備齊"></div>
+      <div class="feat-body"><h3>頭份工業區合法優質廠房｜配備齊</h3><div class="feat-loc">苗栗縣頭份市</div></div>
+    </a>
+    <a href="listing-Z1959714.html" class="feat-card">
+      <div class="feat-photo"><span class="feat-tag">大里產業園區</span><img src="assets/listings/Z1959714/01.jpg" alt="大里工業區核心｜高效企業廠辦"></div>
+      <div class="feat-body"><h3>大里工業區核心｜高效企業廠辦</h3><div class="feat-loc">台中市大里區</div></div>
+    </a>
+    <a href="listing-Z1959713.html" class="feat-card">
+      <div class="feat-photo"><span class="feat-tag">大里產業園區</span><img src="assets/listings/Z1959713/01.jpg" alt="大里工業區核心｜大地坪稀有廠辦"></div>
+      <div class="feat-body"><h3>大里工業區核心｜大地坪稀有廠辦</h3><div class="feat-loc">台中市大里區</div></div>
+    </a>
+    <a href="listing-R306222.html" class="feat-card">
+      <div class="feat-photo"><span class="feat-tag">彰濱產業園區</span><img src="assets/listings/R306222/01.jpg" alt="南投市南崗工業區雙面臨路乙工"></div>
+      <div class="feat-body"><h3>南投市南崗工業區雙面臨路乙工</h3><div class="feat-loc">南投縣南投市</div></div>
+    </a>
+    <a href="listing-Z1959723.html" class="feat-card">
+      <div class="feat-photo"><span class="feat-tag">台中產業園區</span><img src="assets/listings/Z1959723/01.jpg" alt="專營｜台中工業區｜合法廠房"></div>
+      <div class="feat-body"><h3>專營｜台中工業區｜合法廠房</h3><div class="feat-loc">台中市西屯區</div></div>
+    </a>
+  </div>
+  <div style="text-align:center;margin-top:28px;">
+    <a href="search.html" class="btn-a" style="display:inline-flex;">瀏覽全部24筆物件</a>
+  </div>
+</section>
+
+<div class="sec-divider"></div>
+
+<!-- OVERVIEW - 精簡版 -->
 <section class="sec alt" id="overview">
+  <a href="parks.html" aria-label="查看所有產業園區介紹"><img src="assets/common/map-distribution.png" alt="台灣中區工業區分布圖" style="width:100%;max-width:1100px;display:block;margin:0 auto 28px;border-radius:10px;cursor:pointer;"></a>
   <span class="sl">SERVICE OVERVIEW</span>
   <h2 class="st">服務範圍一覽</h2>
   <div class="dv"></div>
-  <p class="ss">橫跨中臺灣四縣市，涵蓋各型工業園區，點選任一園區查看詳情</p>
-
-  <div class="county-map">
-
-    <!-- 苗栗縣 -->
-    <div class="county-group" id="county-miaoli">
-      <div class="county-label"><h3>苗栗縣</h3></div>
-      <div class="parks-grid-4">
-        <a href="park-zhunan.html" class="park-card"><h4>竹南產業園區</h4></a>
-        <a href="park-tongluo.html" class="park-card"><h4>銅鑼產業園區</h4></a>
-        <a href="park-toufen.html" class="park-card"><h4>頭份產業園區</h4></a>
-      </div>
-    </div>
-
-    <!-- 臺中市 -->
-    <div class="county-group" id="county-taichung">
-      <div class="county-label"><h3>臺中市</h3></div>
-      <div class="parks-grid-4">
-        <a href="park-taichung.html" class="park-card"><h4>台中產業園區</h4></a>
-        <a href="park-dajia.html" class="park-card"><h4>大甲幼獅產業園區</h4></a>
-        <a href="park-taichungport-rel.html" class="park-card"><h4>台中港關連產業園區</h4></a>
-        <a href="park-dali.html" class="park-card"><h4>大里產業園區</h4></a>
-        <a href="park-taichungport-tech.html" class="park-card"><h4>臺中港科技產業園區</h4></a>
-        <a href="park-tanzi.html" class="park-card"><h4>潭子科技產業園區</h4></a>
-        <a href="park-software.html" class="park-card"><h4>台中軟體園區</h4></a>
-      </div>
-    </div>
-
-    <!-- 彰化縣 -->
-    <div class="county-group" id="county-changhua">
-      <div class="county-label"><h3>彰化縣</h3></div>
-      <div class="parks-grid-4">
-        <a href="park-tianzhong.html" class="park-card"><h4>田中產業園區</h4></a>
-        <a href="park-fangyuan.html" class="park-card"><h4>芳苑產業園區</h4></a>
-        <a href="park-pitou.html" class="park-card"><h4>埤頭產業園區</h4></a>
-        <a href="park-fuxing.html" class="park-card"><h4>福興產業園區</h4></a>
-        <a href="park-quanxing.html" class="park-card"><h4>全興產業園區</h4></a>
-        <a href="park-zhangbin.html" class="park-card"><h4>彰濱產業園區</h4></a>
-        <a href="park-shetou.html" class="park-card"><h4>社頭織襪產業園區</h4></a>
-      </div>
-    </div>
-
-    <!-- 南投縣 -->
-    <div class="county-group" id="county-nantou">
-      <div class="county-label"><h3>南投縣</h3></div>
-      <div class="parks-grid-4">
-        <a href="park-nangang.html" class="park-card"><h4>南崗產業園區</h4></a>
-        <a href="park-zhushan.html" class="park-card"><h4>竹山產業園區</h4></a>
-      </div>
-    </div>
-
+  <p class="ss">橫跨苗栗・臺中・彰化・南投四縣市，涵蓋19個產業園區，點選上方地圖或下方縣市查看園區介紹</p>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:20px 0 26px;">
+    <a href="parks.html#pk-苗栗縣" style="font-size:0.85rem;padding:8px 18px;background:#edf5f0;color:var(--p);border-radius:20px;font-weight:600;text-decoration:none;transition:background .15s;">苗栗縣・3個園區</a>
+    <a href="parks.html#pk-台中市" style="font-size:0.85rem;padding:8px 18px;background:#edf5f0;color:var(--p);border-radius:20px;font-weight:600;text-decoration:none;transition:background .15s;">臺中市・7個園區</a>
+    <a href="parks.html#pk-彰化縣" style="font-size:0.85rem;padding:8px 18px;background:#edf5f0;color:var(--p);border-radius:20px;font-weight:600;text-decoration:none;transition:background .15s;">彰化縣・7個園區</a>
+    <a href="parks.html#pk-南投縣" style="font-size:0.85rem;padding:8px 18px;background:#edf5f0;color:var(--p);border-radius:20px;font-weight:600;text-decoration:none;transition:background .15s;">南投縣・2個園區</a>
+  </div>
+  <div style="text-align:center;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+    <a href="parks.html" class="btn-a" style="display:inline-flex;">產業園區介紹</a>
+    <a href="search.html" class="btn-w" style="display:inline-flex;color:var(--p);border-color:var(--p);">瀏覽所有物件</a>
   </div>
 </section>
 
 <div class="sec-divider"></div>
 
-<!-- PERFORMANCE -->
-<section class="sec alt" id="performance">
+<!-- PERFORMANCE 精簡版 -->
+<section class="sec" id="performance">
   <span class="sl">RECENT DEALS</span>
-  <h2 class="st">近年媒合成果</h2>
+  <h2 class="st">媒合實績</h2>
   <div class="dv"></div>
-  <p class="perf-note">累計媒合 7 筆產業用地，活化面積達 2.86 公頃</p>
-  <div class="tw">
+  <p class="ss">累計媒合7筆產業用地，近期成交案例</p>
+  <div class="tw" style="max-width:760px;margin:0 auto;">
     <table>
-      <thead>
-        <tr>
-          <th>成交日期</th><th>標的位置</th><th>交易類型</th><th>標的類型</th><th>面積 (m²)</th>
-        </tr>
-      </thead>
+      <thead><tr><th>成交日期</th><th>標的位置</th><th>交易類型</th><th>標的類型</th></tr></thead>
       <tbody>
-        <tr><td>112年4月</td><td>西屯區 協和段</td><td><span class="tb">買賣</span></td><td>乙種工業用地</td><td>約 6,900</td></tr>
-        <tr><td>112年7月</td><td>太平區 宜昌東路</td><td><span class="tb">買賣</span></td><td>廠房</td><td>約 2,100</td></tr>
-        <tr><td>113年10月</td><td>大里區 練武段</td><td><span class="tb">買賣</span></td><td>丁種建築用地</td><td>約 1,500</td></tr>
-        <tr><td>113年12月</td><td>南屯區 工業區二十四路</td><td><span class="tr">租賃</span></td><td>廠房</td><td>約 2,400</td></tr>
-        <tr><td>114年6月</td><td>潭子區 大富路</td><td><span class="tr">租賃</span></td><td>廠房</td><td>約 2,500</td></tr>
-        <tr><td>114年12月</td><td>南屯區 精科中路</td><td><span class="tr">租賃</span></td><td>廠房</td><td>約 1,100</td></tr>
-        <tr><td>115年8月</td><td>鹿港鎮 上林段</td><td><span class="tb">買賣</span></td><td>工業區丁種建築用地</td><td>約 12,140</td></tr>
+        <tr><td>115年8月</td><td>鹿港鎮 上林段</td><td><span class="tb">買賣</span></td><td>工業區丁種建築用地</td></tr>
+        <tr><td>114年12月</td><td>南屯區 精科中路</td><td><span class="tr">租賃</span></td><td>廠房</td></tr>
+        <tr><td>114年6月</td><td>潭子區 大富路</td><td><span class="tr">租賃</span></td><td>廠房</td></tr>
       </tbody>
     </table>
   </div>
+  <div class="case-photo-card">
+    <img src="assets/common/cases/zhangbin-meeting.jpg" alt="彰濱產業園區廠房媒合現場會議">
+    <div class="case-photo-text">
+      <span class="tag">成交案例</span>
+      <h3>彰濱產業園區｜千坪廠房媒合實績</h3>
+      <p>一間坐擁3,672坪土地與6,484坪廠房的金屬製品廠，因產線調整而閒置。委託瑞禾協助尋找買方後，隨即媒合到有意擴廠的電線電纜業者。</p>
+      <p>團隊每週與買方仲介召開進度會議（如圖），逐項溝通價格、付款條件與交屋期程，歷時3個多月，最終促成這筆總價近6.9億元的工業廠房交易。</p>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:22px;">
+    <a href="performance.html" class="btn-a" style="display:inline-flex;">查看完整媒合實績</a>
+  </div>
 </section>
-
-<div class="sec-divider"></div>
 
 <!-- SERVICES - 4欄 -->
 <section class="sec" id="services">
-  <span class="sl">OUR SERVICES</span>
-  <h2 class="st">專業仲介服務內容</h2>
-  <div class="dv"></div>
-  <p class="ss">從調查到媒合，八大具體執行做法，提供一條龍完整服務</p>
-  <div class="steps-grid">
-    <div class="step"><div class="step-num">01 <span style="color:var(--muted);font-weight:400;font-size:.9em;letter-spacing:0;">SURVEY</span></div><h3>閒置用地調查與資料庫建立</h3><p>針對苗中彰投四縣市之指定產業園區及潛在產業用地，進行實地勘查與調閱地籍資料，精確掌握土地利用現況。</p></div>
-    <div class="step"><div class="step-num">02 <span style="color:var(--muted);font-weight:400;font-size:.9em;letter-spacing:0;">INVESTOR</span></div><h3>潛在投資廠商開發</h3><p>採主動拜訪與通路引流雙軌策略，定期參與各大產業公會年會及聯誼活動，主動蒐集企業擴廠、回流投資意向。</p></div>
-    <div class="step"><div class="step-num">03 <span style="color:var(--muted);font-weight:400;font-size:.9em;letter-spacing:0;">MATCHING</span></div><h3>產業用地媒合與全程履歷管理</h3><p>將媒合作業區分仲介媒合、媒合成功、合法使用追蹤三大階段，建構資訊對稱之媒合環境，降低供需雙方溝通成本。</p></div>
-    <div class="step"><div class="step-num">04 <span style="color:var(--muted);font-weight:400;font-size:.9em;letter-spacing:0;">TRAINING</span></div><h3>政策法令教育訓練</h3><p>不定期舉辦人員教育訓練，由法律顧問與資深計畫主持人親自授課，確保團隊精準解讀政策指令與法令現況。</p></div>
-    <div class="step"><div class="step-num">05 <span style="color:var(--muted);font-weight:400;font-size:.9em;letter-spacing:0;">WINDOW</span></div><h3>專人專案單一聯絡窗口</h3><p>建立與中部各產業園區服務中心之單一窗口機制，即時掌握園區內廠商需求或土地釋出訊息。</p></div>
-    <div class="step"><div class="step-num">06 <span style="color:var(--muted);font-weight:400;font-size:.9em;letter-spacing:0;">ONE-STOP</span></div><h3>一站式專業諮詢協助</h3><p>整合法律顧問、特約地政士及專業經紀人，提供設廠法令諮詢、廠商進駐諮詢、土地媒合等全方位服務。</p></div>
-    <div class="step"><div class="step-num">07 <span style="color:var(--muted);font-weight:400;font-size:.9em;letter-spacing:0;">MARKETING</span></div><h3>多元行銷通路與資訊披露</h3><p>透過各大廣告平台、廣告刊物、現場帆布廣告及台灣工業用地供給與服務資訊網等管道，公開披露待媒合土地資訊。</p></div>
-    <div class="step"><div class="step-num">08 <span style="color:var(--muted);font-weight:400;font-size:.9em;letter-spacing:0;">CONTROL</span></div><h3>執行人員控管機制</h3><p>執行人員名單報備機關，統一佩戴專屬識別證進行現地訪視，確保執行程序之專業性與安全防範。</p></div>
-  </div>
+  <img src="assets/common/core-services.jpg" alt="核心服務：土地開發・重劃規劃、房屋買賣・租賃媒合、工業地・廠房專業媒合、資產管理" style="width:100%;max-width:960px;display:block;margin:0 auto;border-radius:14px;box-shadow:var(--shh);">
 </section>
 
 
 
 <div class="sec-divider"></div>
 
-<!-- ORG CHART -->
-<section class="sec alt" id="org">
+<!-- ORG/TEAM TEASER -->
+<section class="sec alt" id="org" style="text-align:center;">
   <span class="sl">ORGANIZATION</span>
-  <h2 class="st">瑞禾組織架構</h2>
-  <div class="dv"></div>
-  <p class="ss">專業分工、協同合作，為客戶提供最完整的工業不動產服務</p>
-
-  <div class="org-chart">
-
-    <div class="org-level">
-      <div class="org-box org-top">
-        <div class="org-name">黃錠銘</div>
-        <div class="org-role">專案計畫總召集人・董事長</div>
-      </div>
-    </div>
-    <div class="org-vline"></div>
-
-    <div class="org-level">
-      <div class="org-box org-mid">
-        <div class="org-name">張現傑</div>
-        <div class="org-role">專案計畫主持人・業務總監</div>
-      </div>
-    </div>
-    <div class="org-vline"></div>
-
-    <div class="org-level">
-      <div class="org-box org-mid">
-        <div class="org-name">張凱翔</div>
-        <div class="org-role">協同專案計畫主持人・協理</div>
-      </div>
-    </div>
-
-    <hr class="org-sep">
-    <div class="org-divider"><span>SPECIALIST TEAM</span></div>
-
-    <div class="org-level">
-      <div class="org-box org-sm">
-        <div class="org-name">法律顧問</div>
-        <div class="org-role">專業法務諮詢</div>
-      </div>
-      <div class="org-box org-sm">
-        <div class="org-name">陳元宏</div>
-        <div class="org-role">特約地政士</div>
-      </div>
-    </div>
-
-    <hr class="org-sep">
-    <div class="org-divider"><span>BUSINESS TEAM</span></div>
-
-    <div class="org-level">
-      <div class="org-box org-sm"><div class="org-name">歐穗鳳</div><div class="org-role">專案業務經理</div></div>
-      <div class="org-box org-sm"><div class="org-name">李武燦</div><div class="org-role">專案業務經理</div></div>
-      <div class="org-box org-sm"><div class="org-name">羅長庚</div><div class="org-role">專案業務經理</div></div>
-      <div class="org-box org-sm"><div class="org-name">王廷家</div><div class="org-role">專案業務經理</div></div>
-      <div class="org-box org-sm"><div class="org-name">陳仁奕</div><div class="org-role">專案業務經理</div></div>
-      <div class="org-box org-sm"><div class="org-name">曾甄茹</div><div class="org-role">專案業務經理</div></div>
-      <div class="org-box org-sm"><div class="org-name">劉佳穎</div><div class="org-role">專案業務經理</div></div>
-    </div>
-
-    <hr class="org-sep">
-    <div class="org-divider"><span>ADMIN SUPPORT</span></div>
-
-    <div class="org-level">
-      <div class="org-box org-sm"><div class="org-name">黃家禎</div><div class="org-role">專案行政人員</div></div>
-      <div class="org-box org-sm"><div class="org-name">張維純</div><div class="org-role">專案行政人員</div></div>
-    </div>
-
+  <h2 class="st">組織架構與團隊成員</h2>
+  <div class="dv" style="margin-left:auto;margin-right:auto;"></div>
+  <p class="ss">專業分工、協同合作，19位夥伴為客戶提供最完整的工業不動產服務</p>
+  <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;max-width:760px;margin:26px auto;">
+    <a href="person-huang-dm.html" style="text-decoration:none;text-align:center;width:84px;">
+      <div style="width:72px;height:72px;border-radius:50%;overflow:hidden;margin:0 auto 8px;border:2px solid var(--a);"><img src="assets/persons/huang-dm/photo.jpg" alt="黃錠銘" style="width:100%;height:100%;object-fit:cover;object-position:top;"></div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--p);">黃錠銘</div>
+      <div style="font-size:0.65rem;color:var(--muted);">董事長</div>
+    </a>
+    <a href="person-zhang.html" style="text-decoration:none;text-align:center;width:84px;">
+      <div style="width:72px;height:72px;border-radius:50%;overflow:hidden;margin:0 auto 8px;border:2px solid var(--bd);"><img src="assets/persons/zhang/photo.jpg" alt="張現傑" style="width:100%;height:100%;object-fit:cover;object-position:top;"></div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--p);">張現傑</div>
+      <div style="font-size:0.65rem;color:var(--muted);">業務總監</div>
+    </a>
+    <a href="person-zhang-kx.html" style="text-decoration:none;text-align:center;width:84px;">
+      <div style="width:72px;height:72px;border-radius:50%;overflow:hidden;margin:0 auto 8px;border:2px solid var(--bd);"><img src="assets/persons/zhang-kx/photo.jpg" alt="張凱翔" style="width:100%;height:100%;object-fit:cover;object-position:top;"></div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--p);">張凱翔</div>
+      <div style="font-size:0.65rem;color:var(--muted);">協理</div>
+    </a>
+    <a href="person-ou.html" style="text-decoration:none;text-align:center;width:84px;">
+      <div style="width:72px;height:72px;border-radius:50%;overflow:hidden;margin:0 auto 8px;border:2px solid var(--bd);"><img src="assets/persons/ou/photo.jpg" alt="歐穗鳳" style="width:100%;height:100%;object-fit:cover;object-position:top;"></div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--p);">歐穗鳳</div>
+      <div style="font-size:0.65rem;color:var(--muted);">業務經理</div>
+    </a>
+    <a href="person-li.html" style="text-decoration:none;text-align:center;width:84px;">
+      <div style="width:72px;height:72px;border-radius:50%;overflow:hidden;margin:0 auto 8px;border:2px solid var(--bd);"><img src="assets/persons/li/photo.jpg" alt="李武燦" style="width:100%;height:100%;object-fit:cover;object-position:top;"></div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--p);">李武燦</div>
+      <div style="font-size:0.65rem;color:var(--muted);">業務經理</div>
+    </a>
+    <a href="person-chen.html" style="text-decoration:none;text-align:center;width:84px;">
+      <div style="width:72px;height:72px;border-radius:50%;overflow:hidden;margin:0 auto 8px;border:2px solid var(--bd);"><img src="assets/persons/chen/photo.jpg" alt="陳仁奕" style="width:100%;height:100%;object-fit:cover;object-position:top;"></div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--p);">陳仁奕</div>
+      <div style="font-size:0.65rem;color:var(--muted);">業務經理</div>
+    </a>
+    <a href="organization.html" style="text-decoration:none;text-align:center;width:84px;">
+      <div style="width:72px;height:72px;border-radius:50%;overflow:hidden;margin:0 auto 8px;background:var(--gl);display:flex;align-items:center;justify-content:center;font-size:0.78rem;font-weight:800;color:var(--p);">+13</div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--p);">查看全部</div>
+      <div style="font-size:0.65rem;color:var(--muted);">團隊成員</div>
+    </a>
   </div>
+  <a href="organization.html" class="btn-a" style="display:inline-flex;">查看組織架構與團隊介紹</a>
 </section>
 
-<!-- TEAM -->
-<section class="sec" id="team">
-  <span class="sl">OUR TEAM</span>
-  <h2 class="st">團隊成員</h2>
+<div class="sec-divider"></div>
+
+<div class="sec-divider"></div>
+
+<!-- INDUSTRY NEWS 精簡版 -->
+<section class="sec alt" id="news">
+  <span class="sl">INDUSTRY NEWS</span>
+  <h2 class="st">產業動態</h2>
   <div class="dv"></div>
-  <p class="ss">瑞禾不動產專業團隊，提供中臺灣工業不動產全方位服務</p>
-
-  <!-- 管理階層 ／ 專業支援 -->
-  <p style="font-size:0.78rem;font-weight:700;color:var(--p);letter-spacing:0.08em;margin:32px 0 12px;text-transform:uppercase;">── 管理階層 ／ 專業支援</p>
-  <div class="team-grid">
-    <a href="person-huang-dm.html" class="tc"><div class="tc-photo"><img src="assets/persons/huang-dm/photo.jpg" alt="黃錠銘"></div><div class="tc-body"><div class="tc-name">黃錠銘</div><div class="tc-role">董事長</div><div class="tc-parks">瑞禾不動產創辦人</div></div></a>
-    <a href="person-zhang-kx.html" class="tc"><div class="tc-photo"><img src="assets/persons/zhang-kx/photo.jpg" alt="張凱翔"></div><div class="tc-body"><div class="tc-name">張凱翔</div><div class="tc-role">協理</div><div class="tc-parks">業務管理・客戶開發</div></div></a>
-    <a href="person-chen-yh.html" class="tc"><div class="tc-photo"><img src="assets/persons/chen-yh/photo.jpg" alt="陳元宏"></div><div class="tc-body"><div class="tc-name">陳元宏</div><div class="tc-role">執行地政士</div><div class="tc-parks">土地登記・產權諮詢</div></div></a>
-    <a href="person-zhang-wc.html" class="tc"><div class="tc-photo"><img src="assets/persons/zhang-wc/photo.jpg" alt="張維純"></div><div class="tc-body"><div class="tc-name">張維純</div><div class="tc-role">秘書</div><div class="tc-parks">行政協調・客戶服務</div></div></a>
-    <a href="person-huang-jz.html" class="tc"><div class="tc-photo"><img src="assets/persons/huang-jz/photo.jpg" alt="黃家禎"></div><div class="tc-body"><div class="tc-name">黃家禎</div><div class="tc-role">行政人員</div><div class="tc-parks">行政事務・文件管理</div></div></a>
+  <p class="ss">第一手掌握全台產業園區開發、招商、動土最新消息</p>
+  <div class="news-grid">
+    <div class="news-card">
+      <div class="news-meta"><span class="news-src">工商時報</span><span>2026.09.21</span></div>
+      <h3>鴻海砸200億投資伺服器製造　高雄白埔產業園區再迎大廠進駐</h3>
+      <p>高雄白埔產業園區舉行動土典禮，除台積電進駐外，據悉鴻海也將設廠生產伺服器，投資金額預估超過200億元。</p>
+      <a href="industry-news.html" class="news-link">閱讀更多 →</a>
+    </div>
+    <div class="news-card">
+      <div class="news-meta"><span class="news-src">聯合報</span><span>2026.08.18</span></div>
+      <h3>嘉義航太暨無人機產業園區下月動工　打造非紅產業鏈大平台</h3>
+      <p>民雄航太暨無人機產業園區面積約50公頃，西側產業園區土木工程已決標，目標2028年完工招商。</p>
+      <a href="industry-news.html" class="news-link">閱讀更多 →</a>
+    </div>
+    <div class="news-card">
+      <div class="news-meta"><span class="news-src">中廣新聞網</span><span>2026.08.04</span></div>
+      <h3>助傳產轉型升級！彰化縣打鐵厝產業園區動土招商</h3>
+      <p>歷經3任縣長逾10年努力，彰化鹿港「打鐵厝產業園區」正式動土招商，將引進低污染精密製造等優質產業。</p>
+      <a href="industry-news.html" class="news-link">閱讀更多 →</a>
+    </div>
   </div>
-
-  <!-- 業務團隊 -->
-  <p style="font-size:0.78rem;font-weight:700;color:var(--p);letter-spacing:0.08em;margin:32px 0 12px;text-transform:uppercase;">── 業務團隊</p>
-  <div class="team-grid">
-    <a href="person-zhang.html" class="tc"><div class="tc-photo"><img src="assets/persons/zhang/photo.jpg" alt="張現傑"></div><div class="tc-body"><div class="tc-name">張現傑</div><div class="tc-role">業務總監</div><div class="tc-parks"><strong>負責園區：</strong><br>台中、台中港科技、竹南、銅鑼、埤頭、社頭</div></div></a>
-    <a href="person-zeng.html" class="tc"><div class="tc-photo"><img src="assets/persons/zeng/photo.jpg" alt="曾甄茹"></div><div class="tc-body"><div class="tc-name">曾甄茹</div><div class="tc-role">業務經理</div><div class="tc-parks"><strong>負責園區：</strong><br>彰濱、台中、大甲幼獅、芳苑、竹山</div></div></a>
-    <a href="person-luo.html" class="tc"><div class="tc-photo"><img src="assets/persons/luo/photo.jpg" alt="羅長庚"></div><div class="tc-body"><div class="tc-name">羅長庚</div><div class="tc-role">業務經理</div><div class="tc-parks"><strong>負責園區：</strong><br>彰濱、南崗、全興、芳苑、大里、田中、埤頭、社頭</div></div></a>
-    <a href="person-chen.html" class="tc"><div class="tc-photo"><img src="assets/persons/chen/photo.jpg" alt="陳仁奕"></div><div class="tc-body"><div class="tc-name">陳仁奕</div><div class="tc-role">業務經理</div><div class="tc-parks"><strong>負責園區：</strong><br>彰濱、全興、台中港關連、頭份、銅鑼、福興</div></div></a>
-    <a href="person-li.html" class="tc"><div class="tc-photo"><img src="assets/persons/li/photo.jpg" alt="李武燦"></div><div class="tc-body"><div class="tc-name">李武燦</div><div class="tc-role">業務經理</div><div class="tc-parks"><strong>負責園區：</strong><br>台中、台中港科技、台中港關連、大里、福興、田中、潭子</div></div></a>
-    <a href="person-liu.html" class="tc"><div class="tc-photo"><img src="assets/persons/liu/photo.jpg" alt="劉佳穎"></div><div class="tc-body"><div class="tc-name">劉佳穎</div><div class="tc-role">業務經理</div><div class="tc-parks"><strong>負責園區：</strong><br>南崗、大甲幼獅、頭份、竹南、潭子、竹山</div></div></a>
-    <a href="person-wang.html" class="tc"><div class="tc-photo"><img src="assets/persons/wang/photo.jpg" alt="王廷家"></div><div class="tc-body"><div class="tc-name">王廷家</div><div class="tc-role">業務經理</div><div class="tc-parks">工業廠房・土地仲介</div></div></a>
-    <a href="person-ou.html" class="tc"><div class="tc-photo"><img src="assets/persons/ou/photo.jpg" alt="歐穗鳳"></div><div class="tc-body"><div class="tc-name">歐穗鳳</div><div class="tc-role">業務經理</div><div class="tc-parks">工業廠房・土地仲介</div></div></a>
+  <div style="text-align:center;margin-top:26px;">
+    <a href="industry-news.html" class="btn-a" style="display:inline-flex;">查看更多產業動態</a>
   </div>
-
 </section>
 
 <div class="sec-divider"></div>
@@ -554,11 +633,88 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
     <div class="ci"><div class="ci-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="ci-label">公司地址</div><div class="ci-val" style="font-size:.86rem">臺中市南屯區<br>益豐路四段91號</div></div>
     <div class="ci"><div class="ci-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><div class="ci-label">主要聯絡人</div><div class="ci-val" style="font-size:.88rem">張現傑<br><span style="font-size:.74rem;font-weight:500;opacity:.78">工業地產部業務總監</span><br><a href="tel:0953909777">0953-909777</a></div></div>
     <div class="ci"><div class="ci-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="ci-label">電子郵件</div><div class="ci-val" style="font-size:.85rem">a.ruei.he@gmail.com</div></div>
-    <div class="ci" style="display:flex;flex-direction:column;align-items:center;"><div class="ci-label" style="margin-bottom:10px;">LINE 官方帳號</div><div style="width:90px;height:90px;background:rgba(255,255,255,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;color:rgba(255,255,255,0.4);">QR</div></div>
+    <a href="https://line.me/ti/p/dTve7SZ48q" target="_blank" rel="noopener" class="ci" style="display:flex;flex-direction:column;align-items:center;text-decoration:none;"><div class="ci-label" style="margin-bottom:10px;">LINE 官方帳號</div><img src="assets/common/line-qr.png" alt="瑞禾開發 LINE 官方帳號 QR Code" style="width:90px;height:90px;border-radius:8px;background:#fff;padding:4px;"></a>
   </div>
   <a href="tel:0423803560" class="contact-cta">立即致電詢問</a>
+  <a href="#" onclick="openInquiry();return false;" class="contact-cta" style="background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,0.5);box-shadow:none;">線上諮詢</a>
 </section>
 
+<!-- RELATED LINKS -->
+<section class="sec alt" id="links" style="padding-top:30px;padding-bottom:30px;">
+  <div style="max-width:900px;margin:0 auto;">
+    <div style="display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;padding:12px 0;border-bottom:1px solid var(--bd);">
+      <div style="font-size:0.85rem;font-weight:700;color:var(--p);min-width:140px;">招商投資服務</div>
+      <a href="https://investtaiwan.nat.gov.tw/" target="_blank" rel="noopener" style="font-size:0.83rem;color:var(--tx);text-decoration:none;">投資台灣入口網</a>
+      <a href="https://invest.taipei/" target="_blank" rel="noopener" style="font-size:0.83rem;color:var(--tx);text-decoration:none;">台北市投資服務辦公室</a>
+      <a href="https://invest.tycg.gov.tw/" target="_blank" rel="noopener" style="font-size:0.83rem;color:var(--tx);text-decoration:none;">桃園市投資服務中心</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;padding:12px 0;border-bottom:1px solid var(--bd);">
+      <div style="font-size:0.85rem;font-weight:700;color:var(--p);min-width:140px;">工業區開發管理單位</div>
+      <a href="https://land.bip.gov.tw/" target="_blank" rel="noopener" style="font-size:0.83rem;color:var(--tx);text-decoration:none;">經濟部產業園區管理局（台灣工業用地供給與服務資訊網）</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;padding:12px 0;">
+      <div style="font-size:0.85rem;font-weight:700;color:var(--p);min-width:140px;">不動產查詢</div>
+      <a href="https://lvr.land.moi.gov.tw/" target="_blank" rel="noopener" style="font-size:0.83rem;color:var(--tx);text-decoration:none;">內政部不動產交易實價查詢服務網</a>
+    </div>
+  </div>
+</section>
+
+<iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+<form id="inqForm" action="https://script.google.com/macros/s/AKfycbxRsrpw3dOrnQiv4JIrT4VgPSD-eoyJx-IL2K3xvG7jZ4WI9c4tyYXvUOX5YM2A2Drk9Q/exec" method="POST" target="hidden_iframe" style="display:none;">
+  <input type="hidden" name="name" id="fName">
+  <input type="hidden" name="phone" id="fPhone">
+  <input type="hidden" name="email" id="fEmail">
+  <input type="hidden" name="msg" id="fMsg">
+  <input type="hidden" name="listingTitle" id="fTitle">
+  <input type="hidden" name="listingCode" id="fCode">
+  <input type="hidden" name="sourceUrl" id="fUrl">
+</form>
+<div class="inq-overlay" id="inqModal">
+  <div class="inq-modal">
+    <button class="inq-close" onclick="closeInquiry()">&times;</button>
+    <h3>線上諮詢</h3>
+    <p class="inq-sub" id="inqSub">留下您的聯絡方式，我們將盡快與您聯繫</p>
+    <div class="inq-field"><label>姓名</label><input type="text" id="inqName" placeholder="請輸入您的姓名"></div>
+    <div class="inq-field"><label>聯絡電話</label><input type="tel" id="inqPhone" placeholder="請輸入聯絡電話"></div>
+    <div class="inq-field"><label>Email（選填）</label><input type="email" id="inqEmail" placeholder="請輸入Email"></div>
+    <div class="inq-field"><label>諮詢內容</label><textarea id="inqMsg" rows="4" placeholder="想了解的廠房廠地需求、預算或方便聯絡時間等"></textarea></div>
+    <button class="inq-submit" onclick="submitInquiry()">送出諮詢</button>
+    <p class="inq-note">送出後我們將盡快與您聯繫</p>
+  </div>
+</div>
+<script>
+var inqTitle = '一般諮詢';
+var inqCode = '';
+function openInquiry(){
+  document.getElementById('inqModal').classList.add('open');
+}
+function closeInquiry(){document.getElementById('inqModal').classList.remove('open');}
+function showInquirySuccess(){
+  document.querySelector('#inqModal .inq-modal').innerHTML =
+    '<div style="text-align:center;padding:16px 0;">' +
+    '<div style="font-size:2.4rem;">\u2705</div>' +
+    '<h3 style="margin-top:12px;">\u5df2\u9001\u51fa\uff01</h3>' +
+    '<p style="font-size:0.85rem;color:#5a6a6a;margin-top:8px;">\u6211\u5011\u5df2\u6536\u5230\u60a8\u7684\u8a62\u554f\uff0c\u6703\u76e1\u5feb\u8207\u60a8\u806f\u7d61\u3002</p>' +
+    '<button class="inq-submit" style="margin-top:18px;" onclick="closeInquiry();setTimeout(function(){location.reload();},300);">\u95dc\u9589</button>' +
+    '</div>';
+}
+function submitInquiry(){
+  var name=document.getElementById('inqName').value.trim();
+  var phone=document.getElementById('inqPhone').value.trim();
+  var email=document.getElementById('inqEmail').value.trim();
+  var msg=document.getElementById('inqMsg').value.trim();
+  if(!name || !phone){alert('請填寫姓名與聯絡電話');return;}
+  document.getElementById('fName').value=name;
+  document.getElementById('fPhone').value=phone;
+  document.getElementById('fEmail').value=email;
+  document.getElementById('fMsg').value=msg;
+  document.getElementById('fTitle').value=inqTitle;
+  document.getElementById('fCode').value=inqCode;
+  document.getElementById('fUrl').value=window.location.href;
+  document.getElementById('inqForm').submit();
+  showInquirySuccess();
+}
+</script>
 <footer>
   <p>© 2025 瑞禾不動產經紀股份有限公司（RUIHE Real Estate）・中臺灣工業不動產專業服務</p>
   <p>臺中市南屯區益豐路四段91號 ｜ Tel: 04-2380-3560</p>
@@ -579,6 +735,55 @@ function gotoCounty(c) {
     document.getElementById(targetId).scrollIntoView({behavior:'smooth', block:'start'});
   }, 50);
 }
+
+// HERO SEARCH → 跳轉到 search.html 並帶入篩選條件
+function goSearch(){
+  var county = document.getElementById('hfCounty').value;
+  var type = document.getElementById('hfType').value;
+  var price = document.getElementById('hfPrice').value;
+  var params = new URLSearchParams();
+  if(county) params.set('county', county);
+  if(type) params.set('type', type);
+  if(price) params.set('price', price);
+  var qs = params.toString();
+  window.location.href = 'search.html' + (qs ? '?' + qs : '');
+}
 </script>
+<script>
+function toggleDropdown(e,el){
+  if(window.innerWidth<=900){
+    e.preventDefault();
+    el.parentElement.classList.toggle('open');
+    return false;
+  }
+}
+</script>
+<!-- SOCIAL FLOAT -->
+<style>
+.social-float{position:fixed;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:480;}
+.social-float .sf-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,0.28);transition:transform .18s ease;}
+.social-float .sf-btn:hover{transform:scale(1.1);}
+.social-float .sf-btn svg{width:20px;height:20px;}
+@media (max-width:640px){
+  .social-float{right:10px;gap:8px;}
+  .social-float .sf-btn{width:38px;height:38px;}
+  .social-float .sf-btn svg{width:17px;height:17px;}
+}
+</style>
+<div class="social-float" aria-label="追蹤瑞禾開發社群帳號">
+  <a href="https://line.me/ti/p/dTve7SZ48q" target="_blank" rel="noopener" aria-label="LINE" class="sf-btn" style="background:#06C755;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 5.94 2 10.7c0 4.27 3.63 7.85 8.53 8.53.33.07.79.22.9.5.1.26.06.66.03.92l-.14 1c-.04.26-.2 1.03.9.56 1.1-.47 5.93-3.49 8.09-5.98C21.8 14.5 22 12.65 22 10.7 22 5.94 17.52 2 12 2zm-3.6 11.9H6.9a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35s.35.16.35.35v4.7h1.15c.2 0 .35.16.35.35s-.15.35-.35.35zm1.9 0h-.35a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35h.35c.2 0 .35.16.35.35v5.05a.35.35 0 0 1-.35.35zm5.15 0a.35.35 0 0 1-.28-.14l-2.4-3.27v3.06a.35.35 0 0 1-.7 0V8.5c0-.16.1-.3.26-.34a.35.35 0 0 1 .38.13l2.4 3.27V8.5a.35.35 0 0 1 .7 0v5.05c0 .16-.1.3-.26.34a.34.34 0 0 1-.1.01zm3.85-4.35h-1.5v1.15h1.5c.2 0 .35.16.35.35s-.16.35-.35.35h-1.5v1.15h1.5c.2 0 .35.16.35.35s-.16.35-.35.35h-1.85a.35.35 0 0 1-.35-.35V8.5c0-.2.16-.35.35-.35h1.85c.2 0 .35.16.35.35s-.16.35-.35.35z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/ruei.he23801259" target="_blank" rel="noopener" aria-label="Instagram" class="sf-btn" style="background:radial-gradient(circle at 30% 110%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%);">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+  </a>
+  <a href="https://www.facebook.com/%E7%91%9E%E7%A6%BE%E9%96%8B%E7%99%BC-100067893450920/" target="_blank" rel="noopener" aria-label="Facebook" class="sf-btn" style="background:#1877F2;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+  </a>
+  <a href="https://www.tiktok.com/@a.ruei.he" target="_blank" rel="noopener" aria-label="TikTok" class="sf-btn" style="background:#010101;">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+  </a>
+</div>
+
 </body>
 </html>
