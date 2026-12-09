@@ -125,6 +125,25 @@ footer a{color:var(--gl);text-decoration:none;}footer a:hover{color:var(--a);}
 .pk-ind{font-size:0.7rem;color:var(--muted);line-height:1.6;}
 
 </style>
+<style id="nav-unified">
+/* 主選單統一樣式 */
+nav .nav-menu{display:flex;gap:0;list-style:none;}
+nav .nav-menu > li > a{font-size:1rem;padding:8px 14px;white-space:nowrap;}
+nav .nav-burger{display:none;}
+@media(max-width:1260px){
+  nav{position:sticky;top:0;}
+  nav .nav-burger{display:flex;order:10;margin-left:14px;}
+  nav .nav-cta{margin-left:auto;}
+  nav .nav-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:10px 5% 16px;gap:2px;box-shadow:0 8px 24px rgba(0,0,0,0.12);border-top:1px solid var(--bd);max-height:calc(100vh - 72px);overflow-y:auto;}
+  nav .nav-menu.open{display:flex;}
+  nav .nav-menu > li > a{font-size:1.05rem;padding:12px 6px;}
+  nav .dropdown{grid-template-columns:repeat(2,1fr);position:static;transform:none;display:none;box-shadow:none;border:none;padding:6px 0 10px 16px;}
+  nav .has-dropdown:hover .dropdown{display:none;}
+  nav .has-dropdown.open .dropdown{display:grid;}
+  nav .has-dropdown > a::after{display:none;}
+}
+@media(max-width:640px){nav .nav-cta{display:none;}}
+</style>
 </head>
 <body>
 
@@ -398,7 +417,7 @@ document.getElementById('burger').addEventListener('click',()=>{
   document.getElementById('nm').classList.toggle('open');
 });
 function toggleDropdown(e,el){
-  if(window.innerWidth<=900){
+  if(window.innerWidth<=1260){
     e.preventDefault();
     el.parentElement.classList.toggle('open');
     return false;
