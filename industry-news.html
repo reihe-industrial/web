@@ -481,5 +481,54 @@ document.getElementById('burger').addEventListener('click',()=>{
   </a>
 </div>
 
+<script>window.NEWS_LIVE_SEL="section.sec .news-grid";</script>
+<script id="news-live">
+/* 產業動態：自動讀取每日更新的新聞（讀不到時保留頁面原有內容） */
+(function(){
+  var API = "https://ruihe-news.ruihe-lvr.workers.dev/news.json";
+  var grid = document.querySelector(window.NEWS_LIVE_SEL || "#news .news-grid");
+  if (!grid || !window.fetch) return;
+  var isHome = !!window.NEWS_LIVE_HOME;
+  function cardDate(c){ var s = c.querySelector(".news-meta span:last-child"); return s ? s.textContent.trim() : ""; }
+  function cardUrl(c){ if (c.getAttribute("data-url")) return c.getAttribute("data-url"); var a = c.querySelector("a.news-link"); return a ? a.getAttribute("href") : ""; }
+  function build(it){
+    var d = document.createElement("div"); d.className = "news-card";
+    var meta = document.createElement("div"); meta.className = "news-meta";
+    var s1 = document.createElement("span"); s1.className = "news-src"; s1.textContent = it.src;
+    var s2 = document.createElement("span"); s2.textContent = it.date;
+    meta.appendChild(s1); meta.appendChild(s2);
+    var h = document.createElement("h3"); h.textContent = it.title;
+    var p = document.createElement("p");
+    var a = document.createElement("a"); a.className = "news-link";
+    if (isHome) {
+      var t = it.short || it.summary || "";
+      if (!it.short && t.length > 60) t = t.slice(0, 58) + "…";
+      p.textContent = t; a.href = "industry-news.html"; a.textContent = "閱讀更多 →";
+    } else {
+      p.textContent = it.summary; a.href = it.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "閱讀原文 →";
+    }
+    d.appendChild(meta); d.appendChild(h); d.appendChild(p); d.appendChild(a);
+    d.setAttribute("data-url", it.url);
+    return d;
+  }
+  var ctl = window.AbortController ? new AbortController() : null;
+  var timer = setTimeout(function(){ if (ctl) ctl.abort(); }, 6000);
+  fetch(API, ctl ? {signal: ctl.signal} : {}).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+    clearTimeout(timer);
+    if (!j || !j.items || !j.items.length) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".news-card"));
+    var seen = {};
+    cards.forEach(function(c){ seen[cardUrl(c)] = 1; seen[c.querySelector("h3") ? c.querySelector("h3").textContent.trim() : ""] = 1; });
+    var fresh = j.items.filter(function(it){ return it && it.url && it.date && !seen[it.url] && !seen[(it.title||"").trim()]; });
+    if (!fresh.length) return;
+    var all = cards.map(function(c){ return {el: c, date: cardDate(c)}; })
+      .concat(fresh.map(function(it){ return {el: build(it), date: it.date}; }));
+    all.sort(function(a, b){ return b.date.localeCompare(a.date); });
+    if (isHome) all = all.slice(0, 3);
+    while (grid.firstChild) grid.removeChild(grid.firstChild);
+    all.forEach(function(x){ grid.appendChild(x.el); });
+  }).catch(function(){ clearTimeout(timer); });
+})();
+</script>
 </body>
 </html>
