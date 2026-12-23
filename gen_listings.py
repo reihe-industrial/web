@@ -83,6 +83,10 @@ TEMPLATE = '''<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
 <meta charset="UTF-8"/>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/common/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/common/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/common/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>{title}｜瑞禾開發</title>
 <meta name="description" content="{addr}，總價{price:,}萬，{spec_desc}">
