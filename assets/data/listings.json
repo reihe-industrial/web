@@ -163,24 +163,6 @@
         "in_park": true
     },
     {
-        "code": "Z1977333",
-        "title": "彰濱大地標全新廠房",
-        "county": "彰化縣",
-        "district": "線西鄉",
-        "ptype": "土地及廠房",
-        "bucket": "廠房",
-        "price": 128000,
-        "land": "2,197.00 坪",
-        "build": "2,349.81 坪",
-        "zone": "工業區丁種建築用地",
-        "park_name": "彰濱產業園區",
-        "link": "listing-Z1977333.html",
-        "date": "2027-05-03",
-        "months": 1,
-        "img": "assets/common/brand-banner.jpg",
-        "in_park": true
-    },
-    {
         "code": "Z1977331",
         "title": "社頭織襪園區合法丁種工業廠房",
         "county": "彰化縣",
