@@ -355,7 +355,7 @@ nav .nav-burger{display:none;}
     <li class="has-dropdown">
       <a href="parks.html" onclick="return toggleDropdown(event,this)">服務園區</a>
       <div class="dropdown">
-        <div class="dd-col"><div class="dd-title">台中市</div>
+        <div class="dd-col"><a href="area-taichung.html" class="dd-title" style="display:block;font-size:0.72rem;font-weight:800;color:var(--ad);letter-spacing:.06em;margin-bottom:9px;padding:0;">台中市全部物件 ›</a>
           <a href="park-taichung.html">台中產業園區</a>
           <a href="park-dali.html">大里產業園區</a>
           <a href="park-software.html">台中軟體園區</a>
@@ -364,7 +364,7 @@ nav .nav-burger{display:none;}
           <a href="park-dajia.html">大甲幼獅園區</a>
           <a href="park-tanzi.html">潭子科技園區</a>
         </div>
-        <div class="dd-col"><div class="dd-title">彰化縣</div>
+        <div class="dd-col"><a href="area-changhua.html" class="dd-title" style="display:block;font-size:0.72rem;font-weight:800;color:var(--ad);letter-spacing:.06em;margin-bottom:9px;padding:0;">彰化縣全部物件 ›</a>
           <a href="park-zhangbin.html">彰濱產業園區</a>
           <a href="park-fangyuan.html">芳苑產業園區</a>
           <a href="park-fuxing.html">福興產業園區</a>
@@ -373,12 +373,12 @@ nav .nav-burger{display:none;}
           <a href="park-shetou.html">社頭織襪園區</a>
           <a href="park-tianzhong.html">田中產業園區</a>
         </div>
-        <div class="dd-col"><div class="dd-title">苗栗縣</div>
+        <div class="dd-col"><a href="area-miaoli.html" class="dd-title" style="display:block;font-size:0.72rem;font-weight:800;color:var(--ad);letter-spacing:.06em;margin-bottom:9px;padding:0;">苗栗縣全部物件 ›</a>
           <a href="park-tongluo.html">銅鑼產業園區</a>
           <a href="park-toufen.html">頭份產業園區</a>
           <a href="park-zhunan.html">竹南產業園區</a>
         </div>
-        <div class="dd-col"><div class="dd-title">南投縣</div>
+        <div class="dd-col"><a href="area-nantou.html" class="dd-title" style="display:block;font-size:0.72rem;font-weight:800;color:var(--ad);letter-spacing:.06em;margin-bottom:9px;padding:0;">南投縣全部物件 ›</a>
           <a href="park-nangang.html">南崗產業園區</a>
           <a href="park-zhushan.html">竹山產業園區</a>
         </div>
@@ -502,6 +502,26 @@ nav .nav-burger{display:none;}
   <div style="text-align:center;margin-top:28px;">
     <a href="search.html" class="btn-a" style="display:inline-flex;">瀏覽全部38筆物件</a>
   </div>
+</section>
+
+<section class="sec" id="areas">
+  <span class="sl">BY REGION</span>
+  <h2 class="st">依地區找物件</h2>
+  <div class="dv"></div>
+  <p class="sd">深耕中臺灣，台中・彰化・苗栗・南投各工業區都有專責業務</p>
+  <style>
+  .ar2grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1150px;margin:28px auto 0}
+  .ar2{position:relative;height:230px;border-radius:14px;overflow:hidden;display:block;text-decoration:none;box-shadow:var(--sh)}
+  .ar2 img{width:100%;height:100%;object-fit:cover;transition:transform .5s;display:block}
+  .ar2:hover img{transform:scale(1.07)}
+  .ar2::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(14,53,32,.9))}
+  .ar2 div{position:absolute;left:18px;right:18px;bottom:16px;z-index:2;color:#fff}
+  .ar2 b{font-size:1.45rem;font-weight:800;letter-spacing:.1em;display:block}
+  .ar2 small{display:block;font-size:.78rem;opacity:.85}
+  .ar2 span{display:inline-block;margin-top:8px;background:var(--a);color:var(--pd);font-size:.74rem;font-weight:800;padding:3px 12px;border-radius:20px}
+  @media(max-width:900px){.ar2grid{grid-template-columns:1fr 1fr}.ar2{height:180px}}
+  </style>
+  <div class="ar2grid"><a class="ar2" href="area-taichung.html"><img src="assets/listings/Z1959713/01.jpg" alt="台中廠房・工業地" loading="lazy"><div><b>台中</b><small>台中工業區・大里・幼獅・關連</small><span>21 筆物件 →</span></div></a><a class="ar2" href="area-changhua.html"><img src="assets/listings/Z1977359/01.jpg" alt="彰化廠房・工業地" loading="lazy"><div><b>彰化</b><small>彰濱・全興・社頭織襪</small><span>9 筆物件 →</span></div></a><a class="ar2" href="area-miaoli.html"><img src="assets/listings/Z1959755/01.jpg" alt="苗栗廠房・工業地" loading="lazy"><div><b>苗栗</b><small>頭份・竹南・銅鑼</small><span>4 筆物件 →</span></div></a><a class="ar2" href="area-nantou.html"><img src="assets/listings/Z1977323/01.jpg" alt="南投廠房・工業地" loading="lazy"><div><b>南投</b><small>南崗・竹山</small><span>4 筆物件 →</span></div></a></div>
 </section>
 
 <div class="sec-divider"></div>
